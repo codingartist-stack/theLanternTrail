@@ -1,0 +1,349 @@
+:root {
+  --bg-parchment: #f7f3e9;
+  --bg-card: #fffdf8;
+  --text-ink: #1e1b18;
+  --text-muted: #5c5349;
+  --accent-forest: #2f5233;
+  --accent-forest-hover: #223d25;
+  --accent-lantern: #e6a132;
+  --accent-berry: #9e3b33;
+  --border-soft: #dcd3c1;
+  --radius-md: 10px;
+  --shadow-card: 0 4px 14px rgba(30, 27, 24, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.page-body {
+  background-color: var(--bg-parchment);
+  color: var(--text-ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header & Mascot */
+.site-header {
+  border-bottom: 1px solid var(--border-soft);
+  background-color: var(--bg-card);
+  padding: 1.5rem 0;
+}
+
+.header-inner {
+  text-align: center;
+}
+
+.mascot-badge {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+  background-color: var(--bg-parchment);
+  border: 2px dashed var(--accent-lantern);
+  color: var(--text-muted);
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+.mascot-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-lantern);
+  background-color: var(--bg-parchment);
+  margin: 0 auto 0.75rem;
+  display: block;
+}
+
+.brand-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-ink);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.brand-tagline {
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.25rem;
+}
+
+/* Home Shelves */
+.main-content {
+  flex: 1;
+  padding: 2.5rem 1.25rem;
+}
+
+.shelf-section {
+  margin-bottom: 3rem;
+}
+
+.shelf-header {
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--accent-lantern);
+  padding-left: 1rem;
+}
+
+.shelf-bedtime .shelf-header {
+  border-left-color: var(--accent-forest);
+}
+
+.section-heading {
+  font-size: 1.65rem;
+  margin-bottom: 0.35rem;
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.5rem;
+}
+
+.story-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.story-cover-placeholder {
+  background-color: #e8e0cf;
+  color: var(--text-muted);
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.story-cover-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.story-card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.story-status-tag {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-forest);
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.story-status-tag.is-upcoming {
+  color: var(--text-muted);
+}
+
+.story-card-title {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.story-card-hook {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.65rem 1.15rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-forest);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-forest-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-ink);
+  border: 1px solid var(--border-soft);
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-parchment);
+}
+
+.btn-disabled {
+  background-color: #e4ddd0;
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* Reader View */
+.reader-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-link {
+  color: var(--accent-forest);
+  text-decoration: none;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.reader-story-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.reader-container {
+  max-width: 720px;
+  padding: 2.5rem 1.25rem;
+  flex: 1;
+}
+
+.scene-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  box-shadow: var(--shadow-card);
+}
+
+.scene-art-frame {
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-soft);
+}
+
+.scene-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.scene-prose p {
+  margin-bottom: 1.15rem;
+  font-size: 1.15rem;
+}
+
+.choices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.choice-btn {
+  text-align: left;
+  background-color: var(--bg-parchment);
+  color: var(--text-ink);
+  border: 1px solid var(--border-soft);
+  padding: 0.9rem 1.15rem;
+  border-radius: 8px;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.choice-btn:hover {
+  border-color: var(--accent-forest);
+  background-color: #efe9da;
+}
+
+.ending-banner {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--accent-berry);
+  background-color: #fbf4f3;
+  border-radius: 4px;
+}
+
+.ending-label {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--accent-berry);
+}
+
+.is-hidden {
+  display: none;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border-soft);
+  padding: 1.25rem 0;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Little Red & The Suspiciously Polite Wolf",
+  "start": "forest_edge",
+  "scenes": {
+    "forest_edge": {
+      "image": "",
+      "paragraphs": [
+        "Your basket is heavy with butter, crusty bread, and a jar of elderberry jam. The forest path splits right past the old mossy milestone.",
+        "To the left lies the sunlit main road. To the right, a narrow deer trail winds straight into the shadowy pines—and a large wolf wearing a velvet waistcoat is currently inspecting his pocket watch beside it."
+      ],
+      "choices": [
+        {
+          "label": "Stick strictly to the sunlit main road.",
+          "next": "main_road"
+        },
+        {
+          "label": "Ask the well-dressed wolf why he has a pocket watch.",
+          "next": "talk_wolf"
+        }
+      ]
+    },
+    "main_road": {
+      "image": "",
+      "paragraphs": [
+        "You ignore the talking wildlife and march briskly down the main road. You arrive at Grandma's cottage twenty minutes early, the bread is still warm, and nobody gets eaten.",
+        "Honestly, common sense ruins a good fairy tale—but Grandma gives you two extra cookies."
+      ],
+      "ending": "The Sensible Ending (1 of 3)",
+      "choices": [
+        { "label": "Play again and make worse choices", "next": "forest_edge" }
+      ]
+    },
+    "talk_wolf": {
+      "image": "",
+      "paragraphs": [
+        "\"Ah, good morning!\" the wolf says, tipping his hat. \"I am a licensed shortcut consultant. That deer trail cuts fifteen minutes off your walk, and the wildflowers are magnificent.\""
+      ],
+      "choices": [
+        {
+          "label": "Take his advice and pick wildflowers off the trail.",
+          "next": "wildflowers"
+        },
+        {
+          "label": "Offer him a slice of bread to leave you alone.",
+          "next": "bribe_wolf"
+        }
+      ]
+    },
+    "wildflowers": {
+      "image": "",
+      "paragraphs": [
+        "While you gather a bouquet of bluebells, the wolf sprints ahead, locks Grandma in the pantry, and puts on her spare nightcap. When you finally knock, his voice sounds suspiciously baritone."
+      ],
+      "ending": "Classic Grimm Trouble (2 of 3)",
+      "choices": [
+        { "label": "Rewind to the forest edge", "next": "forest_edge" }
+      ]
+    },
+    "bribe_wolf": {
+      "image": "",
+      "paragraphs": [
+        "The wolf takes one bite of the crusty sourdough, tears up slightly, and admits he hasn't eaten since Tuesday. He escorts you safely to Grandma's porch in exchange for the rest of the loaf."
+      ],
+      "ending": "The Baker's Truce Ending (3 of 3)",
+      "choices": [{ "label": "Play again", "next": "forest_edge" }]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "red-riding-hood",
+    "category": "adventure",
+    "title": "Little Red & The Suspiciously Polite Wolf",
+    "status": "playable",
+    "cover": "",
+    "hook": "Grandma is sick, the woods are full of shortcuts, and a wolf in a waistcoat just offered you terrible advice."
+  },
+  {
+    "id": "hansel-gretel",
+    "category": "adventure",
+    "title": "Hansel, Gretel & Bad Real Estate",
+    "status": "coming-soon",
+    "cover": "",
+    "hook": "Never trust a house with load-bearing gingerbread walls."
+  },
+  {
+    "id": "sleepy-lantern",
+    "category": "bedtime",
+    "title": "The Fox Who Borrowed a Star",
+    "status": "coming-soon",
+    "cover": "",
+    "hook": "A gentle, quiet walk through the Whispering Woods to return a fallen star before morning."
+  }
+]
