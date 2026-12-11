@@ -7,11 +7,11 @@
       "image": "",
       "paragraphs": [
         "Click! Mom latched the wooden garden gate and tucked a warm cloth over Red's basket. Sweet blackberry steam curled into the morning air.",
-        "\"Keep your boots upon the dirt, and mind the sunny track,\" Mom sang out, tapping Red's nose. \"If strangers stop to chat with you, keep secrets in your pack! Don't tell them where we live at all, or where you're off to go—for what a stranger doesn't know can never bring you woe!\""
+        "\"Keep your boots upon the dirt, and mind the sunny track,\" Mom sang out, tapping Red's nose. \"If strangers stop to chat, keep secrets in your pack! Don't tell them where we live at all, or where you're off to go; for what a stranger doesn't know can never bring you woe!\""
       ],
       "choices": [
         {
-          "label": "Hum a marching tune and count every yellow trail marker.",
+          "label": "Hum a marching tune and count yellow flowers on the trail.",
           "next": "p2a_wolf_hello"
         },
         {
@@ -21,50 +21,50 @@
       ]
     },
     "p2a_wolf_hello": {
-      "artNote": "Barnaby Wolf popping out from behind a pine tree in a fancy vest, bowing so low a pinecone falls out of his hat while Red marches past.",
+      "artNote": "Jasper Wolf popping out from behind a pine tree in a fancy vest, bowing so low a pinecone falls out of his hat while Red marches past.",
       "image": "",
       "paragraphs": [
-        "Rustle, snap! A long shadow dropped right across the sunny path. A stranger swept off his hat so fast a pinecone bounced off his nose.",
-        "\"Well, good day, little traveler!\" he boomed, smooth as melted butter. \"Why, hello there, tiny friend! What a lovely morning stroll! Pray tell me, what delicious treats are tucked inside that bowl?\"",
+        "Rustle, snap! A long shadow dropped right across the sunny path. A stranger swept off his hat.",
+        "\"Well, good day, little traveler!\" he boomed. \"Why, what a lovely morning stroll! Pray tell me, what delicious treats are tucked inside that bowl?\"",
         "He licked a drop of drool off his chin, his eyes glued to Red's wicker basket."
       ],
       "choices": [
         {
           "label": "Give a polite little curtsy, keep walking, and zip your lips.",
-          "next": "p3_clipboard"
+          "next": "p3_sneaky_sniff"
         },
         {
           "label": "Ask him why his nose is twitching like a hungry bunny's.",
-          "next": "p3_clipboard"
+          "next": "p3_sneaky_sniff"
         }
       ]
     },
     "p2b_basket_spill": {
-      "artNote": "Red tripping over a tree root with two tarts flying in the air; Barnaby lunging forward with a silk handkerchief and an overly eager grin.",
+      "artNote": "Red tripping over a tree root with two tarts flying in the air; Jasper lunging forward with a silk handkerchief and an overly eager grin.",
       "image": "",
       "paragraphs": [
         "Wobble. Wobble. THUMP! One sneaky tree root was all it took. Two warm tarts bounced right into a patch of clover.",
-        "Before Red could blink, a furry paw scooped them up and dusted them with a silk handkerchief. \"Allow me!\" a silky voice purred, though his belly let out a hollow GRRRRR-umble.",
+        "Before Little Red could blink, a furry paw scooped them up and dusted them with a silk handkerchief. \"Allow me!\" a silky voice purred, though his belly let out a hollow GRRRRR-umble.",
         "\"Oh, pardon me, a little frog is croaking in my chest! Just hand that heavy basket here and let me do the rest!\""
       ],
       "choices": [
         {
           "label": "Snatch the handle back and say, \"No thanks, I've got it!\"",
-          "next": "p3_clipboard"
+          "next": "p3_sneaky_sniff"
         },
         {
           "label": "Let him sniff the tarts while you brush dirt off your knees.",
-          "next": "p3_clipboard"
+          "next": "p3_sneaky_sniff"
         }
       ]
     },
-    "p3_clipboard": {
-      "artNote": "Barnaby tapping a wooden clipboard with a chewed pencil, leaning way too close while a button pops off his vest.",
+    "p3_sneaky_sniff": {
+      "artNote": "Jasper leaning in with eyes closed, taking a huge, greedy sniff of the basket before Red pulls it back; he licks his lips with a sly grin.",
       "image": "",
       "paragraphs": [
-        "Tap-tap-tap-tap! A chewed-up pencil drummed impatiently against a wooden clipboard. The stranger puffed out his chest until a button popped off and pinged against an oak trunk.",
-        "\"Forest Safety Inspector!\" he announced without blinking. \"Routine check, my little dear! I'll need your street and name, and where you're taking all those tarts—or else it's such a shame!\"",
-        "He leaned in close, pencil poised, waiting for Red to spill the beans."
+        "Snnnnnniiiiiff! The Wolf leaned in low and took a long, greedy whiff of the warm pastries before Red tugged the basket handle right back to her side.",
+        "He swept into a low, fancy bow and flashed a toothy grin. \"Forgive my manners, little friend, my name is Jasper, sweet and good! Now tell me where you're taking those; surely you need a guide through this old wood!\"",
+        "He leaned closer, waiting for Red to speak."
       ],
       "choices": [
         {
@@ -72,55 +72,55 @@
           "next": "p4a_wolf_fooled"
         },
         {
-          "label": "Blurt out, \"Grandma's house by the Three Crooked Oaks!\" before covering your mouth.",
+          "label": "Blurt out, \"Granny's house by the Three Crooked Oaks!\" before covering your mouth.",
           "next": "p4b_wolf_races"
         }
       ]
     },
     "p4a_wolf_fooled": {
-      "artNote": "Barnaby marching up a steep, muddy hill holding a map upside down while Red skips happily along the sunny forest trail.",
+      "artNote": "Jasper sprinting eagerly up a steep, muddy hill toward the clouds while Red skips along the sunny forest trail and a fluffy-tailed squirrel cheers from a low oak branch.",
       "image": "",
       "paragraphs": [
-        "Scratch, scratch, scratch! Barnaby scribbled \"Cloud Mountain\" onto his clipboard and tipped his hat.",
-        "\"Up the muddy cliffs I go! Good luck upon your way!\" he called out, marching straight into a prickly bush in completely the wrong direction.",
-        "Red giggled behind her mittens. Ahead, a bright green frog hopped onto a stepping stone and croaked, \"Ribbit, ribbit, quick as wink—beat me in a hopping race before you stop to blink!\""
+        "Jasper's eyes went wide as saucers. He licked his chops, spun on his heel, and tipped his hat with a grand grin.",
+        "\"Captain Noodle loves his tarts, I see. I'll beat you to his door!\" he boasted, barreling straight up the steep, muddy cliffs in completely the wrong direction.",
+        "Red giggled behind her hands. Up on a low oak branch, a fluffy-tailed squirrel clapped her tiny paws and chattered, \"Clever girl, you fooled that sly old hound! Now scamper off to Granny's house before he turns around!\""
       ],
       "choices": [
         {
-          "label": "Wave to the frog and hurry straight to Grandma's porch.",
-          "next": "p5_cottage_clues"
+          "label": "Wave to the squirrel and hurry straight to Granny's porch.",
+          "next": "p5a_safe_arrival"
         },
         {
-          "label": "Do three giant frog-hops down the path before marching on.",
-          "next": "p5_cottage_clues"
+          "label": "Do a happy victory twirl on the path before marching on.",
+          "next": "p5a_safe_arrival"
         }
       ]
     },
     "p4b_wolf_races": {
-      "artNote": "Barnaby pointing at an empty tree branch while tiptoeing backward toward a secret pine-needle shortcut.",
+      "artNote": "Jasper pointing at an empty tree branch while tiptoeing backward toward a secret pine-needle shortcut.",
       "image": "",
       "paragraphs": [
-        "Barnaby's ears shot straight up like twin flags. \"Gasp! Look high upon that branch—a squirrel wearing boots!\" he shouted, pointing at nothing at all.",
-        "When Red turned back around, Barnaby had vanished in a puff of pine needles—leaving a trail of dusty pawprints racing straight toward the Three Crooked Oaks!",
-        "\"Oh, fiddlesticks and tumbleweeds!\" Red cried, clutching her basket tight. \"He tricked me with a silly look—I have to run tonight!\""
+        "Jasper's ears shot straight up like flags. \"Gasp! Look high upon that branch, a squirrel wearing boots!\" he shouted, pointing at nothing at all.",
+        "When Red turned back around, Jasper had vanished in a puff of pine needles—leaving a trail of dusty pawprints racing straight toward the Three Crooked Oaks!",
+        "\"Well, where'd you go?\" Red blinked and laughed, clutching her basket tight. \"A guide indeed, he vanished fast, and zoomed right out of sight!\""
       ],
       "choices": [
         {
-          "label": "Follow his dusty shortcut prints at top speed to warn Grandma.",
+          "label": "Follow his dusty shortcut prints at top speed to beat him to Granny's.",
           "next": "p5_cottage_clues"
         },
         {
-          "label": "Stop to pick up three shiny buttons he dropped along the road.",
+          "label": "Stop to pick some flowers along the road.",
           "next": "p5_cottage_clues"
         }
       ]
     },
     "p5_cottage_clues": {
-      "artNote": "Red outside Grandma's cottage noticing muddy pawprints on the porch steps and a cracked-open front door.",
+      "artNote": "Red outside Granny's cottage noticing muddy pawprints on the porch steps and a cracked-open front door.",
       "image": "",
       "paragraphs": [
-        "Red reached the cottage beneath the Three Crooked Oaks—and froze. Muddy pawprints led right up the welcome mat. The front door stood cracked open, and a strange, loud SNORT-snuffle rattled the windowpanes.",
-        "\"Something's fishy in the house,\" Red whispered to a bluebird on the fence. \"That doesn't sound like Grandma's snore—it sounds like someone tense!\""
+        "Red reached the cottage beneath the Three Crooked Oaks, and froze. Pawprints led right up the door. The front door stood cracked open, and a strange, loud SNORT, snuffle rattled the windowpanes.",
+        "\"Something's fishy in the house,\" Red whispered to a bluebird on the fence. \"That doesn't sound like Granny's snore at all, sounds like something wrong!\""
       ],
       "choices": [
         {
@@ -133,51 +133,68 @@
         }
       ]
     },
-    "p6a_window_peek": {
-      "artNote": "Through the window, Barnaby struggles to shove Grandma's floral nightcap over his giant ears while Grandma waves from the pantry window.",
+    "p5a_safe_arrival": {
+      "artNote": "Red and Granny standing on the cottage porch watching a muddy Jasper trudge down the distant hill toward the yard.",
       "image": "",
       "paragraphs": [
-        "Red crept beneath the windowsill and peeked inside. Barnaby was wrestling furiously with Grandma's giant floral nightcap, trying to squish his pointy ears underneath.",
-        "Tap-tap-tap! From the tiny pantry window, Grandma waved a wooden spoon. \"Psst! Over here, my clever sprout!\" she whispered through the glass. \"Lock that sneaky rascal out, or give his tail a scare!\""
+        "Red skipped right up to Granny's porch beneath the Three Crooked Oaks—not a single muddy pawprint in sight! Granny swung the door wide open with a warm hug.",
+        "\"You made it safe and sound, my dear!\" Granny cheered, taking the basket. Just then, a pair of muddy ears poked over the distant hill—Jasper had finally figured out Cloud Mountain was a trick, and he was marching straight toward the yard!"
       ],
       "choices": [
         {
-          "label": "Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
+          "label": "Shut and lock the sturdy front door before he reaches the porch.",
           "next": "end_hero"
         },
         {
-          "label": "Tap on the window in a deep voice: \"Inspector Patrol! Come outside!\"",
-          "next": "end_patrol"
+          "label": "Leave a \"free sample\" tart filled with extra spicy mustard on the porch rail.",
+          "next": "end_spicy"
+        }
+      ]
+    },
+    "p6a_window_peek": {
+      "artNote": "Through the window, Jasper struggles to shove Granny's floral nightcap over his giant ears while Granny waves from the pantry window.",
+      "image": "",
+      "paragraphs": [
+        "Red crept beneath the windowsill and peeked inside. Jasper was wrestling furiously with Granny's giant floral nightcap, trying to squish his pointy ears underneath.",
+        "Tap-tap-tap! From the tiny pantry window, Granny waved a wooden spoon. \"Psst! Over here, my clever sprout!\" she whispered through the glass. \"Sneak in quiet, turn the latch, and give his tail a scare!\""
+      ],
+      "choices": [
+        {
+          "label": "Sneak through the back door, free Granny, and lock Jasper on the porch.",
+          "next": "end_hero"
+        },
+        {
+          "label": "Free Granny and dump a pitcher of cold berry punch right over his head!",
+          "next": "end_splash"
         }
       ]
     },
     "p6b_bad_disguise": {
-      "artNote": "Barnaby squeezed into Grandma's rocking chair under a quilt, wearing a crooked nightcap with his bushy tail sticking out.",
+      "artNote": "Jasper squeezed into Granny's rocking chair under a quilt with his bushy tail sticking out; behind him, Granny peeks out through the pantry door slat waving a wooden spoon.",
       "image": "",
       "paragraphs": [
-        "Barnaby leaped into the rocking chair and yanked a patchwork quilt up to his nose, though his bushy tail stuck straight out the side.",
-        "\"Why, hello there, my sweetie-pie!\" he squeaked in a wobbly high voice. \"Come closer to your Granny's chair and feed me tarts right now—my teeth are feeling mighty big, I really don't know how!\"",
-        "Red spotted Grandma's jar of extra-hot horseradish mustard sitting right on the kitchen table."
+        "Jasper leaped into the rocking chair and yanked a patchwork quilt up to his nose, though his bushy tail stuck straight out the side. Behind him, a wooden spoon poked out through the pantry door slat—Grandma was locked inside, waving furiously!",
+        "\"Why, hello there, my sweetie-pie!\" Jasper squeaked in a wobbly high voice. \"Come closer to your Granny's chair and feed me tarts right now, my teeth are feeling mighty big, I really don't know how!\""
       ],
       "choices": [
         {
-          "label": "Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
-          "next": "end_patrol"
+          "label": "Tip the cup of berry punch right onto his furry feet, then pour the whole pitcher on his head!",
+          "next": "end_splash"
         },
         {
-          "label": "Offer \"Grandma\" a giant spoonful of extra-hot horseradish mustard instead.",
-          "next": "end_mustard"
+          "label": "Say you need to butter the tart, but put spicy hot mustard instead and hand it over, from a distance of course.",
+          "next": "end_spicy"
         }
       ]
     },
     "end_hero": {
-      "artNote": "Red and Grandma eating warm tarts by the fireplace while Barnaby peers glumly through the locked window.",
+      "artNote": "Red and Granny eating warm tarts by the fireplace while Jasper peers glumly through the locked window.",
       "image": "",
       "paragraphs": [
-        "Click-clack! Red slipped through the back porch, unlocked the pantry, and teamed up with Grandma to usher a very confused Barnaby straight out onto the front steps.",
-        "\"No tarts for tricks!\" Grandma called through the locked door, raising a warm mug of cider. Inside by the hearth, the blackberry tarts tasted sweeter than ever."
+        "Click-clack! With Jasper safely shut outside, Red and Granny bolted the sturdy front door and slid the wooden latch into place.",
+        "\"No tarts for tricks!\" Granny called through the window, raising a warm mug of cider. Inside by the hearth, the blackberry tarts tasted sweeter than ever."
       ],
-      "ending": "The Secret-Keeper Hero Ending (1 of 3) — Moral: Keep your address and plans private from strangers!",
+      "ending": "The Secret-Keeper Hero Ending (1 of 3)Keep your address and plans private from strangers!",
       "choices": [
         {
           "label": "Read again to find another ending!",
@@ -185,14 +202,14 @@
         }
       ]
     },
-    "end_mustard": {
-      "artNote": "Barnaby's ears shooting steam after tasting spicy mustard, sprinting toward the river while Red and Grandma laugh.",
+    "end_spicy": {
+      "artNote": "Jasper's ears shooting steam after tasting a cayenne-dusted tart, sprinting toward the river while Red and Granny laugh.",
       "image": "",
       "paragraphs": [
-        "\"Open wide for Granny's treat!\" Red sang, popping a giant spoonful of fiery horseradish mustard right into Barnaby's mouth.",
-        "Barnaby's eyes went wide as dinner plates. \"YOWZA-WOWZA, BURNING TONGUE!\" he howled, zooming out the door and diving headfirst into the cold river while Red unlocked the pantry and hugged Grandma tight."
+        "Jasper gobble down the tart in one giant bite.",
+        "Jasper's eyes went wide as dinner plates. \"YOWZA-WOWZA, BURNING TONGUE!\" he howled, zooming out of the yard and diving headfirst into the cold river while Red and Granny laughed safely by the door."
       ],
-      "ending": "The Spicy Surprise Ending (2 of 3) — Moral: Quick thinking can turn a tricky spot into a win!",
+      "ending": "The Spicy Surprise Ending (2 of 3) Quick thinking can turn a tricky spot into a win!",
       "choices": [
         {
           "label": "Read again to find another ending!",
@@ -200,14 +217,15 @@
         }
       ]
     },
-    "end_patrol": {
-      "artNote": "Barnaby scrambling up a tall pine tree while Red, Grandma, and the friendly Woodcutter wave from below.",
+    "end_splash": {
+      "artNote": "Jasper drenched in purple berry punch with a floral nightcap drooping over his eyes, trying to unstick his furry paws as he bolts out the door.",
       "image": "",
       "paragraphs": [
-        "\"Halt right there, Inspector Wolf!\" boomed the friendly Woodcutter at the door, holding up a shiny brass badge. \"Real helpers never ask a kid their street or where they go—so scram right up that tallest pine before I count to four!\"",
-        "Barnaby scrambled up the tree trunk so fast his monocle spun like a top, leaving Red and Grandma safe and laughing over warm tarts."
+        "SPLASH! SPLOOOOSH! First his furry toes got soaked, and then an entire pitcher of cold purple berry punch cascaded right over Jasper's head, plastering his fancy vest to his fur and making his nightcap droop like a soggy pancake.",
+        "\"Yuck! I'm wet and sticky from my ears to my tail!\" Jasper yelped, slipping and sliding across the floorboards. Just then, CLANG-CLANG-CLANG! Granny marched forward banging her wooden spoon against a big metal pot; sending a purple-soaked Jasper bolting straight out the open front door!",
+        "Click-clack went the heavy wooden bolt as Grandma and Red slammed the door shut, giggling all the way to the hearth to nibble on warm blackberry tarts in peace."
       ],
-      "ending": "The Inspector Busted Ending (3 of 3) — Moral: Real helpers never ask kids for private information!",
+      "ending": "The Sticky Wolf Ending (3 of 3) Quick teamwork sends sneaky strangers packing!",
       "choices": [
         {
           "label": "Read again to find another ending!",
