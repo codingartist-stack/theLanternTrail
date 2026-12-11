@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading Story | The Lantern &amp; Tail</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-body">
+  <header class="site-header">
+    <div class="container header-inner reader-nav">
+      <a href="index.html" class="nav-link">&larr; Back to Story Shelf</a>
+      <span id="story-header-title" class="reader-story-title">Story Title</span>
+      <button id="restart-btn" class="btn btn-secondary" type="button">Restart Tale</button>
+    </div>
+  </header>
+
+  <main class="container reader-container">
+    <article class="scene-card">
+      <figure id="scene-art-wrapper" class="scene-art-frame is-hidden">
+        <img id="scene-image" class="scene-image" src="" alt="">
+      </figure>
+
+      <div id="scene-text" class="scene-prose"></div>
+
+      <div id="ending-badge" class="ending-banner is-hidden">
+        <span class="ending-label">The End</span>
+        <p id="ending-summary" class="ending-summary"></p>
+      </div>
+
+      <div id="choices-container" class="choices-list"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">The Lantern &amp; Tail &bull; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="js/player.js"></script>
+</body>
+</html>
