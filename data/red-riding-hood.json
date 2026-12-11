@@ -6,17 +6,16 @@
       "artNote": "Auntie Raccoon welcoming readers by her lantern, or Red at the garden gate with a steaming basket while Mom points down the sunny trail.",
       "image": "",
       "paragraphs": [
-        "Auntie Raccoon swung her glowing lantern low and tapped the floorboards twice. \"Pull up a stool, my clever friends, before this tale begins—for paths are full of tricky folks with big, suspicious grins!\"",
         "Click! Mom latched the wooden garden gate and tucked a warm cloth over Red's basket. Sweet blackberry steam curled into the morning air.",
         "\"Keep your boots upon the dirt, and mind the sunny track,\" Mom sang out, tapping Red's nose. \"If strangers stop to chat with you, keep secrets in your pack! Don't tell them where we live at all, or where you're off to go—for what a stranger doesn't know can never bring you woe!\""
       ],
       "choices": [
         {
-          "label": "Whimsy: Hum a marching tune and count every yellow trail marker.",
+          "label": " Hum a marching tune and count every yellow trail marker.",
           "next": "p2a_wolf_hello"
         },
         {
-          "label": "Silly: Balance the picnic basket right on top of your hood like a circus star.",
+          "label": " Balance the picnic basket right on top of your hood like a circus star.",
           "next": "p2b_basket_spill"
         }
       ]
@@ -31,11 +30,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Give a polite little curtsy, keep walking, and zip your lips.",
+          "label": " Give a polite little curtsy, keep walking, and zip your lips.",
           "next": "p3_clipboard"
         },
         {
-          "label": "Silly: Ask him why his nose is twitching like a hungry bunny's.",
+          "label": " Ask him why his nose is twitching like a hungry bunny's.",
           "next": "p3_clipboard"
         }
       ]
@@ -50,11 +49,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Snatch the handle back and say, 'No thanks, I've got it!'",
+          "label": " Snatch the handle back and say, 'No thanks, I've got it!'",
           "next": "p3_clipboard"
         },
         {
-          "label": "Silly: Let him sniff the tarts while you brush dirt off your knees.",
+          "label": " Let him sniff the tarts while you brush dirt off your knees.",
           "next": "p3_clipboard"
         }
       ]
@@ -69,11 +68,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Tell him you're delivering soup to 'Captain Noodle on Cloud Mountain.'",
+          "label": " Tell him you're delivering soup to 'Captain Noodle on Cloud Mountain.'",
           "next": "p4a_wolf_fooled"
         },
         {
-          "label": "Silly: Blurting out, 'Grandma's house by the Three Crooked Oaks!' before covering your mouth.",
+          "label": " Blurting out, 'Grandma's house by the Three Crooked Oaks!' before covering your mouth.",
           "next": "p4b_wolf_races"
         }
       ]
@@ -88,11 +87,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Wave to the frog and hurry straight to Grandma's porch.",
+          "label": " Wave to the frog and hurry straight to Grandma's porch.",
           "next": "p5_cottage_clues"
         },
         {
-          "label": "Silly: Do three giant frog-hops down the path before marching on.",
+          "label": " Do three giant frog-hops down the path before marching on.",
           "next": "p5_cottage_clues"
         }
       ]
@@ -107,11 +106,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Follow his dusty shortcut prints at top speed to warn Grandma.",
+          "label": " Follow his dusty shortcut prints at top speed to warn Grandma.",
           "next": "p5_cottage_clues"
         },
         {
-          "label": "Silly: Stop to pick up three shiny buttons he dropped along the road.",
+          "label": " Stop to pick up three shiny buttons he dropped along the road.",
           "next": "p5_cottage_clues"
         }
       ]
@@ -125,11 +124,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Tiptoe quietly around to peek through the kitchen window first.",
+          "label": " Tiptoe quietly around to peek through the kitchen window first.",
           "next": "p6a_window_peek"
         },
         {
-          "label": "Silly: Knock loudly on the front door and sing out, 'Special Delivery!'",
+          "label": " Knock loudly on the front door and sing out, 'Special Delivery!'",
           "next": "p6b_bad_disguise"
         }
       ]
@@ -143,11 +142,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
+          "label": " Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
           "next": "end_hero"
         },
         {
-          "label": "Silly: Tap on the window in a deep voice: 'Inspector Patrol! Come outside!'",
+          "label": " Tap on the window in a deep voice: 'Inspector Patrol! Come outside!'",
           "next": "end_patrol"
         }
       ]
@@ -162,11 +161,11 @@
       ],
       "choices": [
         {
-          "label": "Whimsy: Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
+          "label": " Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
           "next": "end_patrol"
         },
         {
-          "label": "Silly: Offer 'Grandma' a giant spoonful of extra-hot horseradish mustard instead.",
+          "label": " Offer 'Grandma' a giant spoonful of extra-hot horseradish mustard instead.",
           "next": "end_mustard"
         }
       ]
