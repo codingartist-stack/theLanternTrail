@@ -3,7 +3,7 @@
   "start": "p1_start",
   "scenes": {
     "p1_start": {
-      "artNote": "Auntie Raccoon welcoming readers by her lantern, or Red at the garden gate with a steaming basket while Mom points down the sunny trail.",
+      "artNote": "Red at the garden gate with a steaming basket while Mom points down the sunny trail.",
       "image": "",
       "paragraphs": [
         "Click! Mom latched the wooden garden gate and tucked a warm cloth over Red's basket. Sweet blackberry steam curled into the morning air.",
@@ -11,11 +11,11 @@
       ],
       "choices": [
         {
-          "label": " Hum a marching tune and count every yellow trail marker.",
+          "label": "Hum a marching tune and count every yellow trail marker.",
           "next": "p2a_wolf_hello"
         },
         {
-          "label": " Balance the picnic basket right on top of your hood like a circus star.",
+          "label": "Balance the picnic basket right on top of your hood like a circus star.",
           "next": "p2b_basket_spill"
         }
       ]
@@ -30,11 +30,11 @@
       ],
       "choices": [
         {
-          "label": " Give a polite little curtsy, keep walking, and zip your lips.",
+          "label": "Give a polite little curtsy, keep walking, and zip your lips.",
           "next": "p3_clipboard"
         },
         {
-          "label": " Ask him why his nose is twitching like a hungry bunny's.",
+          "label": "Ask him why his nose is twitching like a hungry bunny's.",
           "next": "p3_clipboard"
         }
       ]
@@ -49,11 +49,11 @@
       ],
       "choices": [
         {
-          "label": " Snatch the handle back and say, 'No thanks, I've got it!'",
+          "label": "Snatch the handle back and say, \"No thanks, I've got it!\"",
           "next": "p3_clipboard"
         },
         {
-          "label": " Let him sniff the tarts while you brush dirt off your knees.",
+          "label": "Let him sniff the tarts while you brush dirt off your knees.",
           "next": "p3_clipboard"
         }
       ]
@@ -68,11 +68,11 @@
       ],
       "choices": [
         {
-          "label": " Tell him you're delivering soup to 'Captain Noodle on Cloud Mountain.'",
+          "label": "Tell him you're delivering soup to \"Captain Noodle on Cloud Mountain.\"",
           "next": "p4a_wolf_fooled"
         },
         {
-          "label": " Blurting out, 'Grandma's house by the Three Crooked Oaks!' before covering your mouth.",
+          "label": "Blurt out, \"Grandma's house by the Three Crooked Oaks!\" before covering your mouth.",
           "next": "p4b_wolf_races"
         }
       ]
@@ -81,17 +81,17 @@
       "artNote": "Barnaby marching up a steep, muddy hill holding a map upside down while Red skips happily along the sunny forest trail.",
       "image": "",
       "paragraphs": [
-        "Scratch, scratch, scratch! Barnaby scribbled 'Cloud Mountain' onto his clipboard and tipped his hat.",
+        "Scratch, scratch, scratch! Barnaby scribbled \"Cloud Mountain\" onto his clipboard and tipped his hat.",
         "\"Up the muddy cliffs I go! Good luck upon your way!\" he called out, marching straight into a prickly bush in completely the wrong direction.",
         "Red giggled behind her mittens. Ahead, a bright green frog hopped onto a stepping stone and croaked, \"Ribbit, ribbit, quick as wink—beat me in a hopping race before you stop to blink!\""
       ],
       "choices": [
         {
-          "label": " Wave to the frog and hurry straight to Grandma's porch.",
+          "label": "Wave to the frog and hurry straight to Grandma's porch.",
           "next": "p5_cottage_clues"
         },
         {
-          "label": " Do three giant frog-hops down the path before marching on.",
+          "label": "Do three giant frog-hops down the path before marching on.",
           "next": "p5_cottage_clues"
         }
       ]
@@ -106,11 +106,11 @@
       ],
       "choices": [
         {
-          "label": " Follow his dusty shortcut prints at top speed to warn Grandma.",
+          "label": "Follow his dusty shortcut prints at top speed to warn Grandma.",
           "next": "p5_cottage_clues"
         },
         {
-          "label": " Stop to pick up three shiny buttons he dropped along the road.",
+          "label": "Stop to pick up three shiny buttons he dropped along the road.",
           "next": "p5_cottage_clues"
         }
       ]
@@ -124,11 +124,11 @@
       ],
       "choices": [
         {
-          "label": " Tiptoe quietly around to peek through the kitchen window first.",
+          "label": "Tiptoe quietly around to peek through the kitchen window first.",
           "next": "p6a_window_peek"
         },
         {
-          "label": " Knock loudly on the front door and sing out, 'Special Delivery!'",
+          "label": "Knock loudly on the front door and sing out, \"Special Delivery!\"",
           "next": "p6b_bad_disguise"
         }
       ]
@@ -142,11 +142,11 @@
       ],
       "choices": [
         {
-          "label": " Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
+          "label": "Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
           "next": "end_hero"
         },
         {
-          "label": " Tap on the window in a deep voice: 'Inspector Patrol! Come outside!'",
+          "label": "Tap on the window in a deep voice: \"Inspector Patrol! Come outside!\"",
           "next": "end_patrol"
         }
       ]
@@ -161,11 +161,11 @@
       ],
       "choices": [
         {
-          "label": " Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
+          "label": "Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
           "next": "end_patrol"
         },
         {
-          "label": " Offer 'Grandma' a giant spoonful of extra-hot horseradish mustard instead.",
+          "label": "Offer \"Grandma\" a giant spoonful of extra-hot horseradish mustard instead.",
           "next": "end_mustard"
         }
       ]
@@ -175,8 +175,7 @@
       "image": "",
       "paragraphs": [
         "Click-clack! Red slipped through the back porch, unlocked the pantry, and teamed up with Grandma to usher a very confused Barnaby straight out onto the front steps.",
-        "\"No tarts for tricks!\" Grandma called through the locked door, raising a warm mug of cider. Inside by the hearth, the blackberry tarts tasted sweeter than ever.",
-        "Auntie Raccoon winked from the corner of the tavern. 'When smooth-talkers ask where you're off to or stay, a smart little traveler sends them away!'"
+        "\"No tarts for tricks!\" Grandma called through the locked door, raising a warm mug of cider. Inside by the hearth, the blackberry tarts tasted sweeter than ever."
       ],
       "ending": "The Secret-Keeper Hero Ending (1 of 3) — Moral: Keep your address and plans private from strangers!",
       "choices": [
@@ -190,9 +189,8 @@
       "artNote": "Barnaby's ears shooting steam after tasting spicy mustard, sprinting toward the river while Red and Grandma laugh.",
       "image": "",
       "paragraphs": [
-        "'Open wide for Granny's treat!' Red sang, popping a giant spoonful of fiery horseradish mustard right into Barnaby's mouth.",
-        "Barnaby's eyes went wide as dinner plates. 'YOWZA-WOWZA, BURNING TONGUE!' he howled, zooming out the door and diving headfirst into the cold river while Red unlocked the pantry and hugged Grandma tight.'",
-        "Auntie Raccoon chuckled beside her glowing lantern. 'Even if strangers get you to chat, quick thinking and courage will flatten them flat!'"
+        "\"Open wide for Granny's treat!\" Red sang, popping a giant spoonful of fiery horseradish mustard right into Barnaby's mouth.",
+        "Barnaby's eyes went wide as dinner plates. \"YOWZA-WOWZA, BURNING TONGUE!\" he howled, zooming out the door and diving headfirst into the cold river while Red unlocked the pantry and hugged Grandma tight."
       ],
       "ending": "The Spicy Surprise Ending (2 of 3) — Moral: Quick thinking can turn a tricky spot into a win!",
       "choices": [
@@ -206,9 +204,8 @@
       "artNote": "Barnaby scrambling up a tall pine tree while Red, Grandma, and the friendly Woodcutter wave from below.",
       "image": "",
       "paragraphs": [
-        "'Halt right there, Inspector Wolf!' boomed the friendly Woodcutter at the door, holding up a shiny brass badge. 'Real helpers never ask a kid their street or where they go—so scram right up that tallest pine before I count to four!'",
-        "Barnaby scrambled up the tree trunk so fast his monocle spun like a top, leaving Red and Grandma safe and laughing over warm tarts.",
-        "Auntie Raccoon raised her lantern high. 'True helpers respect every rule that you keep—now off to the next tale, or straight off to sleep!'"
+        "\"Halt right there, Inspector Wolf!\" boomed the friendly Woodcutter at the door, holding up a shiny brass badge. \"Real helpers never ask a kid their street or where they go—so scram right up that tallest pine before I count to four!\"",
+        "Barnaby scrambled up the tree trunk so fast his monocle spun like a top, leaving Red and Grandma safe and laughing over warm tarts."
       ],
       "ending": "The Inspector Busted Ending (3 of 3) — Moral: Real helpers never ask kids for private information!",
       "choices": [
