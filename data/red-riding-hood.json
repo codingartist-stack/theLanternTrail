@@ -1,68 +1,223 @@
 {
-  "title": "Little Red & The Suspiciously Polite Wolf",
-  "start": "forest_edge",
+  "title": "Little Red & The Very Polite Stranger",
+  "start": "p1_start",
   "scenes": {
-    "forest_edge": {
+    "p1_start": {
+      "artNote": "Auntie Raccoon welcoming readers by her lantern, or Red at the garden gate with a steaming basket while Mom points down the sunny trail.",
       "image": "",
       "paragraphs": [
-        "Your basket is heavy with butter, crusty bread, and a jar of elderberry jam. The forest path splits right past the old mossy milestone.",
-        "To the left lies the sunlit main road. To the right, a narrow deer trail winds straight into the shadowy pines—and a large wolf wearing a velvet waistcoat is currently inspecting his pocket watch beside it."
+        "Auntie Raccoon swung her glowing lantern low and tapped the floorboards twice. \"Pull up a stool, my clever friends, before this tale begins—for paths are full of tricky folks with big, suspicious grins!\"",
+        "Click! Mom latched the wooden garden gate and tucked a warm cloth over Red's basket. Sweet blackberry steam curled into the morning air.",
+        "\"Keep your boots upon the dirt, and mind the sunny track,\" Mom sang out, tapping Red's nose. \"If strangers stop to chat with you, keep secrets in your pack! Don't tell them where we live at all, or where you're off to go—for what a stranger doesn't know can never bring you woe!\""
       ],
       "choices": [
         {
-          "label": "Stick strictly to the sunlit main road.",
-          "next": "main_road"
+          "label": "Whimsy: Hum a marching tune and count every yellow trail marker.",
+          "next": "p2a_wolf_hello"
         },
         {
-          "label": "Ask the well-dressed wolf why he has a pocket watch.",
-          "next": "talk_wolf"
+          "label": "Silly: Balance the picnic basket right on top of your hood like a circus star.",
+          "next": "p2b_basket_spill"
         }
       ]
     },
-    "main_road": {
+    "p2a_wolf_hello": {
+      "artNote": "Barnaby Wolf popping out from behind a pine tree in a fancy vest, bowing so low a pinecone falls out of his hat while Red marches past.",
       "image": "",
       "paragraphs": [
-        "You ignore the talking wildlife and march briskly down the main road. You arrive at Grandma's cottage twenty minutes early, the bread is still warm, and nobody gets eaten.",
-        "Honestly, common sense ruins a good fairy tale—but Grandma gives you two extra cookies."
-      ],
-      "ending": "The Sensible Ending (1 of 3)",
-      "choices": [
-        { "label": "Play again and make worse choices", "next": "forest_edge" }
-      ]
-    },
-    "talk_wolf": {
-      "image": "",
-      "paragraphs": [
-        "\"Ah, good morning!\" the wolf says, tipping his hat. \"I am a licensed shortcut consultant. That deer trail cuts fifteen minutes off your walk, and the wildflowers are magnificent.\""
+        "Rustle, snap! A long shadow dropped right across the sunny path. A stranger swept off his hat so fast a pinecone bounced off his nose.",
+        "\"Well, good day, little traveler!\" he boomed, smooth as melted butter. \"Why, hello there, tiny friend! What a lovely morning stroll! Pray tell me, what delicious treats are tucked inside that bowl?\"",
+        "He licked a drop of drool off his chin, his eyes glued to Red's wicker basket."
       ],
       "choices": [
         {
-          "label": "Take his advice and pick wildflowers off the trail.",
-          "next": "wildflowers"
+          "label": "Whimsy: Give a polite little curtsy, keep walking, and zip your lips.",
+          "next": "p3_clipboard"
         },
         {
-          "label": "Offer him a slice of bread to leave you alone.",
-          "next": "bribe_wolf"
+          "label": "Silly: Ask him why his nose is twitching like a hungry bunny's.",
+          "next": "p3_clipboard"
         }
       ]
     },
-    "wildflowers": {
+    "p2b_basket_spill": {
+      "artNote": "Red tripping over a tree root with two tarts flying in the air; Barnaby lunging forward with a silk handkerchief and an overly eager grin.",
       "image": "",
       "paragraphs": [
-        "While you gather a bouquet of bluebells, the wolf sprints ahead, locks Grandma in the pantry, and puts on her spare nightcap. When you finally knock, his voice sounds suspiciously baritone."
+        "Wobble. Wobble. THUMP! One sneaky tree root was all it took. Two warm tarts bounced right into a patch of clover.",
+        "Before Red could blink, a furry paw scooped them up and dusted them with a silk handkerchief. \"Allow me!\" a silky voice purred, though his belly let out a hollow GRRRRR-umble.",
+        "\"Oh, pardon me, a little frog is croaking in my chest! Just hand that heavy basket here and let me do the rest!\""
       ],
-      "ending": "Classic Grimm Trouble (2 of 3)",
       "choices": [
-        { "label": "Rewind to the forest edge", "next": "forest_edge" }
+        {
+          "label": "Whimsy: Snatch the handle back and say, 'No thanks, I've got it!'",
+          "next": "p3_clipboard"
+        },
+        {
+          "label": "Silly: Let him sniff the tarts while you brush dirt off your knees.",
+          "next": "p3_clipboard"
+        }
       ]
     },
-    "bribe_wolf": {
+    "p3_clipboard": {
+      "artNote": "Barnaby tapping a wooden clipboard with a chewed pencil, leaning way too close while a button pops off his vest.",
       "image": "",
       "paragraphs": [
-        "The wolf takes one bite of the crusty sourdough, tears up slightly, and admits he hasn't eaten since Tuesday. He escorts you safely to Grandma's porch in exchange for the rest of the loaf."
+        "Tap-tap-tap-tap! A chewed-up pencil drummed impatiently against a wooden clipboard. The stranger puffed out his chest until a button popped off and pinged against an oak trunk.",
+        "\"Forest Safety Inspector!\" he announced without blinking. \"Routine check, my little dear! I'll need your street and name, and where you're taking all those tarts—or else it's such a shame!\"",
+        "He leaned in close, pencil poised, waiting for Red to spill the beans."
       ],
-      "ending": "The Baker's Truce Ending (3 of 3)",
-      "choices": [{ "label": "Play again", "next": "forest_edge" }]
+      "choices": [
+        {
+          "label": "Whimsy: Tell him you're delivering soup to 'Captain Noodle on Cloud Mountain.'",
+          "next": "p4a_wolf_fooled"
+        },
+        {
+          "label": "Silly: Blurting out, 'Grandma's house by the Three Crooked Oaks!' before covering your mouth.",
+          "next": "p4b_wolf_races"
+        }
+      ]
+    },
+    "p4a_wolf_fooled": {
+      "artNote": "Barnaby marching up a steep, muddy hill holding a map upside down while Red skips happily along the sunny forest trail.",
+      "image": "",
+      "paragraphs": [
+        "Scratch, scratch, scratch! Barnaby scribbled 'Cloud Mountain' onto his clipboard and tipped his hat.",
+        "\"Up the muddy cliffs I go! Good luck upon your way!\" he called out, marching straight into a prickly bush in completely the wrong direction.",
+        "Red giggled behind her mittens. Ahead, a bright green frog hopped onto a stepping stone and croaked, \"Ribbit, ribbit, quick as wink—beat me in a hopping race before you stop to blink!\""
+      ],
+      "choices": [
+        {
+          "label": "Whimsy: Wave to the frog and hurry straight to Grandma's porch.",
+          "next": "p5_cottage_clues"
+        },
+        {
+          "label": "Silly: Do three giant frog-hops down the path before marching on.",
+          "next": "p5_cottage_clues"
+        }
+      ]
+    },
+    "p4b_wolf_races": {
+      "artNote": "Barnaby pointing at an empty tree branch while tiptoeing backward toward a secret pine-needle shortcut.",
+      "image": "",
+      "paragraphs": [
+        "Barnaby's ears shot straight up like twin flags. \"Gasp! Look high upon that branch—a squirrel wearing boots!\" he shouted, pointing at nothing at all.",
+        "When Red turned back around, Barnaby had vanished in a puff of pine needles—leaving a trail of dusty pawprints racing straight toward the Three Crooked Oaks!",
+        "\"Oh, fiddlesticks and tumbleweeds!\" Red cried, clutching her basket tight. \"He tricked me with a silly look—I have to run tonight!\""
+      ],
+      "choices": [
+        {
+          "label": "Whimsy: Follow his dusty shortcut prints at top speed to warn Grandma.",
+          "next": "p5_cottage_clues"
+        },
+        {
+          "label": "Silly: Stop to pick up three shiny buttons he dropped along the road.",
+          "next": "p5_cottage_clues"
+        }
+      ]
+    },
+    "p5_cottage_clues": {
+      "artNote": "Red outside Grandma's cottage noticing muddy pawprints on the porch steps and a cracked-open front door.",
+      "image": "",
+      "paragraphs": [
+        "Red reached the cottage beneath the Three Crooked Oaks—and froze. Muddy pawprints led right up the welcome mat. The front door stood cracked open, and a strange, loud SNORT-snuffle rattled the windowpanes.",
+        "\"Something's fishy in the house,\" Red whispered to a bluebird on the fence. \"That doesn't sound like Grandma's snore—it sounds like someone tense!\""
+      ],
+      "choices": [
+        {
+          "label": "Whimsy: Tiptoe quietly around to peek through the kitchen window first.",
+          "next": "p6a_window_peek"
+        },
+        {
+          "label": "Silly: Knock loudly on the front door and sing out, 'Special Delivery!'",
+          "next": "p6b_bad_disguise"
+        }
+      ]
+    },
+    "p6a_window_peek": {
+      "artNote": "Through the window, Barnaby struggles to shove Grandma's floral nightcap over his giant ears while Grandma waves from the pantry window.",
+      "image": "",
+      "paragraphs": [
+        "Red crept beneath the windowsill and peeked inside. Barnaby was wrestling furiously with Grandma's giant floral nightcap, trying to squish his pointy ears underneath.",
+        "Tap-tap-tap! From the tiny pantry window, Grandma waved a wooden spoon. \"Psst! Over here, my clever sprout!\" she whispered through the glass. \"Lock that sneaky rascal out, or give his tail a scare!\""
+      ],
+      "choices": [
+        {
+          "label": "Whimsy: Sneak through the back door, free Grandma, and lock Barnaby on the porch.",
+          "next": "end_hero"
+        },
+        {
+          "label": "Silly: Tap on the window in a deep voice: 'Inspector Patrol! Come outside!'",
+          "next": "end_patrol"
+        }
+      ]
+    },
+    "p6b_bad_disguise": {
+      "artNote": "Barnaby squeezed into Grandma's rocking chair under a quilt, wearing a crooked nightcap with his bushy tail sticking out.",
+      "image": "",
+      "paragraphs": [
+        "Barnaby leaped into the rocking chair and yanked a patchwork quilt up to his nose, though his bushy tail stuck straight out the side.",
+        "\"Why, hello there, my sweetie-pie!\" he squeaked in a wobbly high voice. \"Come closer to your Granny's chair and feed me tarts right now—my teeth are feeling mighty big, I really don't know how!\"",
+        "Red spotted Grandma's jar of extra-hot horseradish mustard sitting right on the kitchen table."
+      ],
+      "choices": [
+        {
+          "label": "Whimsy: Pretend you left the tarts outside, slip out the door, and call the Woodcutter.",
+          "next": "end_patrol"
+        },
+        {
+          "label": "Silly: Offer 'Grandma' a giant spoonful of extra-hot horseradish mustard instead.",
+          "next": "end_mustard"
+        }
+      ]
+    },
+    "end_hero": {
+      "artNote": "Red and Grandma eating warm tarts by the fireplace while Barnaby peers glumly through the locked window.",
+      "image": "",
+      "paragraphs": [
+        "Click-clack! Red slipped through the back porch, unlocked the pantry, and teamed up with Grandma to usher a very confused Barnaby straight out onto the front steps.",
+        "\"No tarts for tricks!\" Grandma called through the locked door, raising a warm mug of cider. Inside by the hearth, the blackberry tarts tasted sweeter than ever.",
+        "Auntie Raccoon winked from the corner of the tavern. 'When smooth-talkers ask where you're off to or stay, a smart little traveler sends them away!'"
+      ],
+      "ending": "The Secret-Keeper Hero Ending (1 of 3) — Moral: Keep your address and plans private from strangers!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
+    },
+    "end_mustard": {
+      "artNote": "Barnaby's ears shooting steam after tasting spicy mustard, sprinting toward the river while Red and Grandma laugh.",
+      "image": "",
+      "paragraphs": [
+        "'Open wide for Granny's treat!' Red sang, popping a giant spoonful of fiery horseradish mustard right into Barnaby's mouth.",
+        "Barnaby's eyes went wide as dinner plates. 'YOWZA-WOWZA, BURNING TONGUE!' he howled, zooming out the door and diving headfirst into the cold river while Red unlocked the pantry and hugged Grandma tight.'",
+        "Auntie Raccoon chuckled beside her glowing lantern. 'Even if strangers get you to chat, quick thinking and courage will flatten them flat!'"
+      ],
+      "ending": "The Spicy Surprise Ending (2 of 3) — Moral: Quick thinking can turn a tricky spot into a win!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
+    },
+    "end_patrol": {
+      "artNote": "Barnaby scrambling up a tall pine tree while Red, Grandma, and the friendly Woodcutter wave from below.",
+      "image": "",
+      "paragraphs": [
+        "'Halt right there, Inspector Wolf!' boomed the friendly Woodcutter at the door, holding up a shiny brass badge. 'Real helpers never ask a kid their street or where they go—so scram right up that tallest pine before I count to four!'",
+        "Barnaby scrambled up the tree trunk so fast his monocle spun like a top, leaving Red and Grandma safe and laughing over warm tarts.",
+        "Auntie Raccoon raised her lantern high. 'True helpers respect every rule that you keep—now off to the next tale, or straight off to sleep!'"
+      ],
+      "ending": "The Inspector Busted Ending (3 of 3) — Moral: Real helpers never ask kids for private information!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
     }
   }
 }
