@@ -1,0 +1,280 @@
+{
+  "title": "The Bremen Town Band: The Super-Silly Road Trip",
+  "start": "p1_start",
+  "scenes": {
+    "p1_start": {
+      "artNote": "A cheerful donkey with a small travel pack meeting a hound dog, a tabby cat, and a plump rooster on a sunny country road with a wooden signpost pointing to Bremen.",
+      "image": "",
+      "paragraphs": [
+        "Once upon a time on a farmyard so neat, lived a hardworking donkey with creak-cracking feet. His master was grumpy and wanted him gone, so Donkey packed bags at the break of the dawn! \"To Bremen!\" he brayed with a twinkle and grin, \"where fame as a street-band musician begins!\"",
+        "Along the warm road he met three silly pals: a hound dog who howled at the squirrels and owls, a tabby who napped instead of chasing mice, and a plump little rooster who hated sunrise! Together they formed the most wonderful crew—the wackiest band that the forest e'er knew!",
+        "Before marching into the shadowy trees, Donkey stopped by a stump and said, \"Warm-up time, please!\""
+      ],
+      "choices": [
+        {
+          "label": "Sing your loudest, most ear-splitting animal song, till the pinecones drop down as you march right along.",
+          "next": "p2a_loud_choir"
+        },
+        {
+          "label": "Grab buckets, spoons, and a washboard to play, making a junkyard parade on your way.",
+          "next": "p2b_junkyard_band"
+        }
+      ]
+    },
+    "p2a_loud_choir": {
+      "artNote": "Donkey, Dog, Cat, and Rooster singing loudly together while three pinecones bonk Dog on the nose; a warm glowing window flickers through the twilight trees ahead.",
+      "image": "",
+      "paragraphs": [
+        "HEE-HAW! WOOF-HOWL! MEOW-SCREECH! DOODLE-DOO! They belted a chorus that shook the whole zoo! Three pinecones fell straight from an oak tree above, and BOINK! bonked poor Dog on his nose with a shove!",
+        "As twilight crept in and the forest grew deep, Rooster flapped up a pine tree to take a quick peep. \"A cozy warm lantern shines bright through the trees!\" he crowed to his buddies, \"and I smell sweet cheese!\""
+      ],
+      "choices": [
+        {
+          "label": "March straight toward the warm glowing light, hoping for supper and beds for the night.",
+          "next": "p3a_robbers_hideout"
+        },
+        {
+          "label": "Follow a trail of spilled jellybeans sweet, leading right up to some giant boot-feet.",
+          "next": "p3b_clumsy_ambush"
+        }
+      ]
+    },
+    "p2b_junkyard_band": {
+      "artNote": "Donkey wearing an upside-down bucket hat, Dog holding a wooden spoon, Cat strumming a washboard, and Rooster blowing a brass kazoo as they march toward a glowing cabin.",
+      "image": "",
+      "paragraphs": [
+        "With a bucket-hat crown on dear Donkey's grey head, a spoon in Dog's teeth, and a washboard to shred, plus a shiny brass kazoo for Rooster to blow, they marched down the trail putting on a grand show: CLANG! SCRATCH! TOOT-TOOT!",
+        "Night fell pretty fast and their tummies went GRUMBLE!—playing four-part harmony out in the jungle! Up ahead through the pines stood a cabin aglow, smelling strongly of pies and warm biscuits below!"
+      ],
+      "choices": [
+        {
+          "label": "Tiptoe right up to the windowpane glass, and peek at the goodies inside as you pass.",
+          "next": "p3a_robbers_hideout"
+        },
+        {
+          "label": "Play a loud front-porch serenade right at the door, clanging and tooting a musical roar.",
+          "next": "p3c_porch_serenade"
+        }
+      ]
+    },
+    "p3a_robbers_hideout": {
+      "artNote": "Donkey peeking through a cabin window at a gang of clumsy, messy robbers counting gold coins around a table piled with roast chicken and blueberry pies.",
+      "image": "",
+      "paragraphs": [
+        "Donkey tiptoed on hooves to the glowing glass pane, and gasped at the sight inside out of the rain! Around a huge table sat robbers so messy, counting gold coins and eating pies dressy!",
+        "\"Those thieves stole the baker's best blueberry tart!\" whispered Cat, twitching whiskers and thumping her heart. \"Let's give them a spook that they'll never forget—and rescue that supper before it gets et!\""
+      ],
+      "choices": [
+        {
+          "label": "Stack up in a four-animal tower outside, to look like a giant scary monster ten-wide.",
+          "next": "p4a_monster_pyramid"
+        },
+        {
+          "label": "Send Rooster sneaking right down the brick flue, to rain black chimney soot down on the crew.",
+          "next": "p4b_soot_and_unicorn"
+        }
+      ]
+    },
+    "p3b_clumsy_ambush": {
+      "artNote": "Two sleepy robber lookouts staring wide-eyed at Donkey's floppy ears in the moonlight beside a wooden wagon full of treasure.",
+      "image": "",
+      "paragraphs": [
+        "Following jellybeans red, green, and blue, the band stumbled right on two lookouts—who knew! Guarding a wagon of shiny gold loot, the sleepy big robbers blinked wide at each snoot.",
+        "\"Gasp, Boss!\" cried the tall one, knees knocking in fright, \"A giant fuzz-unicorn walked out tonight!\""
+      ],
+      "choices": [
+        {
+          "label": "Play right along—let Donkey snort loud, and stomp his big hooves like a unicorn proud.",
+          "next": "p4b_soot_and_unicorn"
+        },
+        {
+          "label": "Launch a surprise tickle-pounce on their toes, tangling their shoelaces up in tight bows.",
+          "next": "p4c_lookout_lasso"
+        }
+      ]
+    },
+    "p3c_porch_serenade": {
+      "artNote": "The robber boss throwing open the cabin front door holding a lantern, choking on mashed potatoes as the four musical animals stand stacked on the porch.",
+      "image": "",
+      "paragraphs": [
+        "CLANG-SCRATCH-TOOT-HEE-HAW! rang out on the porch, louder than fireworks, brighter than torch! Inside the warm cabin, the robber boss choked on giant mashed taters—COUGH-SPUTTER-CROAK!",
+        "\"What in the blazes is making that din?!\" he yelled, flinging open the front door within—only to spot four strange shadows stacked high, blinking back at him beneath the night sky!"
+      ],
+      "choices": [
+        {
+          "label": "Tumble right in through the windowpane wide, landing ker-splash in the supper inside.",
+          "next": "p4a_monster_pyramid"
+        },
+        {
+          "label": "Have Rooster blow his brass kazoo right on the tip of the robber boss's nose.",
+          "next": "p4d_kazoo_honk"
+        }
+      ]
+    },
+    "p4a_monster_pyramid": {
+      "artNote": "The four-animal pyramid crashing through the open window straight into a giant bowl of mashed potatoes on the robbers' dining table.",
+      "image": "",
+      "paragraphs": [
+        "OOF! GRUNT! WOBBLE! Dog hopped on Donkey's strong back, Cat climbed on Dog, Rooster topped off the stack! At Donkey's big nod, they leaned into the glass, and belted a concert that rattled the brass: HEE-HAW! BARK! YOWL! DOODLE-DOO!",
+        "CRASH! went the window—and down came the heap, landing KER-SPLASH! in mashed taters knee-deep!"
+      ],
+      "choices": [
+        {
+          "label": "Fling flying biscuits and honk loud and clear, chasing the robbers right out in sheer fear.",
+          "next": "p5a_midnight_return"
+        },
+        {
+          "label": "Let Cat hiss like a kettle while Donkey kicks chairs, sending the robbers flying out in pairs.",
+          "next": "p5b_potato_stampede"
+        }
+      ]
+    },
+    "p4b_soot_and_unicorn": {
+      "artNote": "The clumsy robbers hiding under their dining table trembling like jelly as black soot clouds the room and spooky animal noises echo outside.",
+      "image": "",
+      "paragraphs": [
+        "POOF! fell a soot-cloud—or \"UNICORN!\" cried the lookouts who bolted right back inside! The whole gang of robbers dove under the oak, trembling like jelly and choking on smoke!",
+        "They slammed the door tight and hid under their chairs, peeking out sideways in comical scares!"
+      ],
+      "choices": [
+        {
+          "label": "Peek through the keyhole and wail like a ghost: WOOOO-HEE-HAW! till they shiver the most.",
+          "next": "p5a_midnight_return"
+        },
+        {
+          "label": "Bust the door open together as one, rolling inside like a bowling-ball fun.",
+          "next": "p5b_potato_stampede"
+        }
+      ]
+    },
+    "p4c_lookout_lasso": {
+      "artNote": "Two robber lookouts with tied-together shoelaces tripping and rolling straight into an empty wooden pickle barrel while Dog and Cat high-five.",
+      "image": "",
+      "paragraphs": [
+        "Dog grabbed a lasso while Cat tied a knot, hooking their shoelaces right on the spot! When both lookouts tried to run back to their crew, they tripped on their toes—BONK! THUD!—and flew into a giant round pickle-vat drum, rolling away while they sucked on their thumb!"
+      ],
+      "choices": [
+        {
+          "label": "Roll the big barrel aside with a grin, and sneak to the cabin to surprise those within.",
+          "next": "p4d_kazoo_honk"
+        },
+        {
+          "label": "Shout \"THE SHERIFF IS HERE!\" in four animal squeaks, sending the whole gang running for weeks.",
+          "next": "p5b_potato_stampede"
+        }
+      ]
+    },
+    "p4d_kazoo_honk": {
+      "artNote": "Rooster blowing a brass kazoo right on the robber boss's nose, making his hat fly ten feet in the air as the robbers topple like bowling pins.",
+      "image": "",
+      "paragraphs": [
+        "TOOOOOOOT! went the kazoo right onto his snout! The robber boss crossed both his eyes with a shout! His hat shot ten feet in the air with a POP!, and backward he tumbled—WHOOPS-A-DAISY, FLOP!—knocking his buddies right down like ninepins, tangled in tablecloths up to their chins!"
+      ],
+      "choices": [
+        {
+          "label": "Block the front doorway and demand with a bray, that they drop all the gold coins before running away.",
+          "next": "p5a_midnight_return"
+        },
+        {
+          "label": "March right behind them with buckets and spoons, chasing them out to your loudest band tunes.",
+          "next": "p5c_marching_chase"
+        }
+      ]
+    },
+    "p5a_midnight_return": {
+      "artNote": "Inside the dark cabin at night, the robber boss strikes a match and sees Cat's glowing green eyes on the rug while Donkey, Dog, and Rooster prepare to pounce.",
+      "image": "",
+      "paragraphs": [
+        "With robbers chased out in the shadowy night, the four friends locked doors and blew out every light. Donkey snoozed warm by the hearth-fire's glow, Dog by the door, Cat on rugs down below, and Rooster perched high on a rafter to sleep.",
+        "Later at midnight, one thief took a creep! Striking a match in the cabin so dark, he saw Cat's green eyes—and mistook them for sparks!"
+      ],
+      "choices": [
+        {
+          "label": "Have Cat spit like firecrackers right at his nose, while Dog gives a nip to the tip of his toes.",
+          "next": "end_monster_report"
+        },
+        {
+          "label": "Let Donkey deliver a giant hoof-boost, while Rooster crows loud from his high wooden roost.",
+          "next": "end_monster_report"
+        }
+      ]
+    },
+    "p5b_potato_stampede": {
+      "artNote": "The robbers leaping out the cabin windows in total panic while Donkey, Dog, Cat, and Rooster stand covered in mashed potatoes beside a table full of pies and gold.",
+      "image": "",
+      "paragraphs": [
+        "Covered in taters and fluffy black soot, the band looked so wacky from ear-tip to foot that robbers leaped out through the windows in fright, leaving behind every pie in their sight! Every gold coin and sweet biscuit stayed put, as the thieves sprinted off without looking at foot!"
+      ],
+      "choices": [
+        {
+          "label": "Pull up four chairs to the banquet spread wide, and enjoy a sweet midnight pie-party inside.",
+          "next": "end_cozy_band"
+        },
+        {
+          "label": "Pack up the gold coins and pies in a cart, to return to the baker with generous heart.",
+          "next": "end_town_heroes"
+        }
+      ]
+    },
+    "p5c_marching_chase": {
+      "artNote": "The four musicians marching down a moonlit forest road banging buckets and blowing kazoos as the robbers sprint straight into the town jail cell and lock themselves inside.",
+      "image": "",
+      "paragraphs": [
+        "CLANG! SCRATCH! TOOT-HEE-HAW! Down the moonlit lane, the four buddies marched like a musical train! Banging their buckets and blowing kazoos, they chased those poor robbers right out of their shoes—straight to the town jail, where the thieves locked the gate, begging for quiet before it got late!"
+      ],
+      "choices": [
+        {
+          "label": "Take a grand bow in the bright village square, as the sleepy-eyed mayor wakes up in his chair.",
+          "next": "end_town_heroes"
+        },
+        {
+          "label": "March happily back to your cozy wood shack, for blueberry pie and a bedtime snack.",
+          "next": "end_cozy_band"
+        }
+      ]
+    },
+    "end_monster_report": {
+      "artNote": "The robber boss running wildly down the forest path screaming in terror while Donkey, Dog, Cat, and Rooster laugh happily on the cabin porch.",
+      "image": "",
+      "paragraphs": [
+        "HISS! SNAP! THWACK! COCK-A-DOODLE-DOO! Out of the cabin the robber boss flew! He ran to his gang yelling, \"Run for your lives! A witch scratched my nose with ten prickly knives, a goblin bit ankles, a giant swung wood, and a judge on the roof yelled: COOK HIM FOR GOOD!\"",
+        "Those robbers ne'er came to the forest again, and the four silly pals lived in harmony then—practicing terribly, happy and free, in the coziest clubhouse beneath the oak tree!"
+      ],
+      "ending": "The Monster Report Ending (1 of 3) When good friends stick together and use their voices, even the biggest bullies run for the hills!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
+    },
+    "end_cozy_band": {
+      "artNote": "Donkey, Dog, Cat, and Rooster wearing party hats around the cabin table feasting on blueberry pie and biscuits by a warm crackling fireplace.",
+      "image": "",
+      "paragraphs": [
+        "With robbers long gone down the shadowy track, the four hungry friends had a marvelous snack! Roast chicken, biscuits, and blueberry pie filled up their tummies right up to the sky! Their beds were so soft and their clubhouse so grand, they stayed right at home as the Forest's Best Band!"
+      ],
+      "ending": "The Cozy Cabin Band Ending (2 of 3) Sometimes the best adventures happen when you team up with good friends along the way!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
+    },
+    "end_town_heroes": {
+      "artNote": "Townspeople cheering and throwing confetti as Donkey, Dog, Cat, and Rooster march into town pulling a wagon of recovered pies and gold coins while wearing shiny medals.",
+      "image": "",
+      "paragraphs": [
+        "Next morning the band marched right into the square, pulling a wagon of pies through the air—banging their buckets and tooting with pride, with shiny gold coins stacked neatly inside! The grateful townspeople cheered with delight, crowned them Official Town Band on the spot, and gave them sweet treats and warm naps every night!"
+      ],
+      "ending": "The Town Heroes Ending (3 of 3) Everyone has a special talent—even if it's just making a whole lot of noise for a good cause!",
+      "choices": [
+        {
+          "label": "Read again to find another ending!",
+          "next": "p1_start"
+        }
+      ]
+    }
+  }
+}
