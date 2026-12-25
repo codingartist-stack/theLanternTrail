@@ -3,94 +3,94 @@
   "start": "p1_start",
   "scenes": {
     "p1_start": {
-      "artNote": "Little Red Riding Hood skipping down a sunny forest path carrying a basket of cinnamon buns and honey butter, while a glittery purple butterfly lands on a toadstool.",
+      "artNote": "Little Red Riding Hood standing at attention in her bright red cape holding a basket of giant cinnamon buns, deciding between marching like a royal cake-guard or sneaking like a dramatic spy ninja down the forest path.",
       "image": "",
       "paragraphs": [
-        "Once upon a time in a village so neat, lived a bouncy young girl with bright bows on her feet. Her mother adored her, her Granny did too, and stitched her a hood of the sunniest hue—a bright cherry red that looked splendid and sweet, so \"Little Red Riding Hood\" rang down the street!",
-        "One morning her mother packed cinnamon buns, plus sweet honey butter for Granny to munch. \"Now keep to the path where the sunny blooms grow, don't chat with big strangers, and steady you go! And promise me, sweetie, right under the trees, you won't stop to juggle three bumblebee knees!\"",
-        "Little Red giggled and skipped out the gate: boing-boing, tra-la-la!—she couldn't wait!",
-        "Into the forest Red merrily hopped, when right on a toadstool a butterfly stopped! Its wings were bright purple, all sparkly and cute, and it wiggled its whiskers and let out a TOOT!"
+        "Once upon a time there lived a bouncy young girl who loved two things more than anything in the world: dramatic entrances and her grandmother's famous cinnamon buns. Her grandmother had stitched her a velvet cape so dazzlingly cherry-red that squirrels wore tiny leaf-sunglasses just to look at her, and everybody called her Little Red Riding Hood.",
+        "One morning, her mother packed a basket with warm cinnamon buns and a tub of sweet honey butter. \"Granny has a terrible case of the sniffles,\" Mom said, tapping Red's nose. \"Take her this basket, keep straight to the path, do not tell strangers where we live, and whatever you do, do NOT stop to practice your opera singing.\"",
+        "Red saluted so hard she nearly knocked her own hood off. As she stepped into the sunny woods, she knew a mission this important required the right style."
       ],
       "choices": [
         {
-          "label": "March straight down the trail like a royal cake-guard, humming a tune while you step through the yard.",
-          "next": "p2a_straight_path"
+          "label": "March straight down the main road like an ultra-serious Royal Cake-Guard on official pastry duty.",
+          "next": "p2a_royal_guard"
         },
         {
-          "label": "Chase the loud butterfly straight off the track, into the bushes for berry-sweet snacks.",
-          "next": "p2b_berry_bushes"
+          "label": "Sneak into the berry bushes like a Super-Secret Berry-Eating Spy Ninja on a snack mission.",
+          "next": "p2b_spy_ninja"
         }
       ]
     },
-    "p2a_straight_path": {
-      "artNote": "A goofy grey wolf trying unsuccessfully to hide his giant fluffy tail behind a tiny skinny twig while his stomach grumbles loudly; woodcutters work far in the background.",
+    "p2a_royal_guard": {
+      "artNote": "Red marching stiffly like a royal guard while a dramatic grey wolf tries to hide his giant fluffy tail behind a twig way too skinny for him; woodcutters chop trees in the background.",
       "image": "",
       "paragraphs": [
-        "Red marched down the path with her nose in the air, guarding her basket with pride and great care. Soon CHOP-THWACK-A-TIMBER! rang out through the trees—the friendly woodcutters were chopping with ease. Just then a grey wolf stepped out from a twig, way too skinny to hide his giant tail-wig!",
-        "\"Good morning, young lady!\" the silly wolf sighed, while his empty big tummy went GRUMBLE! inside. \"Pray tell me, sweet traveler, skipping so fast, what yummy-yum treats are tucked under that cloth?\""
+        "STOMP-SWING! STOMP-SWING! Red marched down the main road with her chin held high, glaring fiercely at suspicious-looking pinecones. Nearby, woodcutters were chopping trees—CHOP! THWACK! TIMBER!—which made the local wildlife nervous.",
+        "Suddenly, a large grey wolf stepped out from behind a twig that was roughly the width of a toothpick and failed completely to hide his giant, fluffy bottom. \"Ahem! Good morning, Officer Cake-Guard!\" the wolf said smoothly, though his empty tummy immediately betrayed him with a loud GRUMBLE-RUMBLE-GURGLE! \"What top-secret deliciousness is inside that basket?\""
       ],
       "choices": [
         {
-          "label": "Chat sweetly and tell him all Granny's details—her cottage, her cold, and her cinnamon trails.",
+          "label": "Drop the royal guard act, chat politely, and tell him Granny's exact address and cold symptoms.",
           "next": "p3a_wolf_shortcut"
         },
         {
-          "label": "Make a big goofy face, point straight at the bog, and send him off chasing a musical frog.",
+          "label": "Put on your best royal voice and point him straight toward the stinky swamp 'shortcut.'",
           "next": "p3b_swamp_trick"
         }
       ]
     },
-    "p2b_berry_bushes": {
-      "artNote": "Little Red Riding Hood in a blueberry bush with a bright blue tongue while a grey wolf pops out behind a shrub with his nose twitching wildly.",
+    "p2b_spy_ninja": {
+      "artNote": "Red hiding in a blueberry bush with a bright blue tongue and berry stains on her cheeks while a grey wolf pops out behind a shrub with his nose twitching wildly.",
       "image": "",
       "paragraphs": [
-        "Red wandered deep where the blueberries grew, and ate so many her tongue turned bright blue! Her tummy went bloop! as she giggled with glee, far out of sight of the woodcutters' trees. Then SNIFF-SNIFF-A-SNORT!—out popped a grey wolf, whose nose wiggled faster than golf balls in golf!",
-        "\"Well, hello, Blue-Tongue!\" the silly wolf purred, trying to sound like a sweet little bird. \"Those buns in your basket smell scrumptious and sweet—pray tell, who is getting that marvelous treat?\""
+        "ROLL! DUCK! SOMERSAULT! Red tumbled into the bushes like a world-class spy ninja—and immediately got distracted by wild blueberries. She ate so many that her tongue turned neon blue and her tummy went BLOOP! Because she had left the road, the woodcutters were far out of earshot.",
+        "SNIFF-SNIFF-SNORT! Out popped a large grey wolf, his nose twitching like a windshield wiper in a hurricane. \"Well, hello, Agent Blue-Tongue,\" the wolf purred, trying to sound harmless. \"I am a certified Pastry Inspector. Hand over that basket for a routine crumb check!\""
       ],
       "choices": [
         {
-          "label": "Brag loudly about all the buns in your pack, and tell him the path to your grandmother's shack.",
+          "label": "Fall for the 'Pastry Inspector' trick and tell him all about Granny's cottage past the mill.",
           "next": "p3a_wolf_shortcut"
         },
         {
-          "label": "Toss a sweet bun like a flying-disk toy, and zoom back to the trail shouting \"Golly, oh boy!\"",
+          "label": "Launch a cinnamon bun like a ninja throwing-star and zoom back to the main road.",
           "next": "p3c_flying_pastry"
         }
       ]
     },
     "p3a_wolf_shortcut": {
-      "artNote": "The wolf zooming off down a shortcut while Little Red Riding Hood stands at a bubbling creek with mossy stepping stones and a wobbly fallen log.",
+      "artNote": "The wolf zooming off down a shortcut while Red stands at a bubbling creek with mossy stepping stones and a wobbly fallen log.",
       "image": "",
       "paragraphs": [
-        "\"I'm off to see Granny!\" Red cheerfully cried, \"past the old creaky mill where the buttercups hide!\"",
-        "\"Aha!\" grinned the wolf. \"Let's make it a race—I'll take the short trail to that wonderful place!\" Pitter-patter-ZOOM! off he dashed down the lane, while Red reached a creek high after the rain. The bridge had washed out, leaving stones slick with moss, and one wobbly log for her boots to tiptoe across."
+        "\"I'm taking these to Granny's house!\" Red announced proudly. \"Right past the creaky old watermill, first cottage on the left!\"",
+        "\"Fascinating!\" grinned the wolf, rubbing his paws together. \"Tell you what—you take the scenic route, and I'll take the express lane!\" PITTER-PATTER-ZOOM! He vanished in a cloud of dust.",
+        "Red marched onward until she reached a bubbling creek. The wooden bridge had washed out, leaving only a row of slippery, mossy stepping stones and a very wobbly fallen log."
       ],
       "choices": [
         {
-          "label": "Hop on the mossy stones just like a frog: ribbit-BOING, splash! right past the big log.",
+          "label": "Hop across the mossy stepping stones like a dignified Royal Frog: ribbit-BOING!",
           "next": "p4a_slippery_stones"
         },
         {
-          "label": "Balance the basket right on top of your head, and tightrope-walk over the log instead.",
+          "label": "Balance the basket right on top of your head and tightrope-walk across the wobbly log.",
           "next": "p4b_log_wobble"
         }
       ]
     },
     "p3b_swamp_trick": {
-      "artNote": "The wolf belly-flopping into a bubbly mud bog with three green frogs sitting on his snout while Little Red Riding Hood laughs and approaches a creaky mill blocked by honking geese.",
+      "artNote": "The wolf belly-flopping into a bubbly mud bog with three green frogs sitting on his snout while Red laughs and approaches a creaky mill blocked by grumpy geese.",
       "image": "",
       "paragraphs": [
-        "Red giggled and pointed straight into the muck, where bubbly brown mud wished the silly wolf luck. \"My Granny lives right in that squishy mud pit, where three grumpy woodcutters sharpen their wits!\"",
-        "\"Oh, splendid! A mud bath!\" the goofy wolf cried, and SPLAT! belly-flopped right into the tide! Three tiny green frogs hopped onto his snout, and started a ribbit-croak! chorus right out.",
-        "Red laughed till she wobbled and skipped to the mill, where five bossy geese blocked the road on the hill: HONK-HISS-A-HONK!"
+        "Red narrowed her eyes like a seasoned detective and pointed straight at the bubbliest, stinkiest mud bog in the forest. \"By royal decree, Granny's cottage is right across that mud pit—just past those giant woodcutters sharpening their shiny axes!\"",
+        "\"A mud spa! How luxurious!\" stammered the wolf, his ears flopping over his eyes like wet socks. He sprinted off and SPLAT!—belly-flopped straight into the deepest goo in the county! Three tiny green frogs hopped onto his snout and began a lively croaking concert.",
+        "Laughing until her sides hurt, Red marched on to the creaky old mill, where five bossy geese blocked the road, honking angrily: HONK! HISS! HONK!"
       ],
       "choices": [
         {
-          "label": "Flap both your elbows and honk back with pride, speaking \"Fluent Goose\" as you strut side-by-side.",
+          "label": "Flap your elbows and honk back with authority to speak 'Fluent Goose.'",
           "next": "p4c_goose_parade"
         },
         {
-          "label": "Sprinkle sweet crumbs on the grass with a grin, and tiptoe right past while they gobble them in.",
+          "label": "Toss a handful of cinnamon crumbs as a distraction and tiptoe past while they snack.",
           "next": "p4e_quiet_sneak"
         }
       ]
@@ -99,34 +99,34 @@
       "artNote": "The wolf leaping like a kangaroo and bonking his nose on a tree branch after a flying cinnamon bun while Red runs into a meadow full of floating white dandelion fluff.",
       "image": "",
       "paragraphs": [
-        "Remembering Mommy's wise words in the sun, Red whipped out a pastry and launched that sweet bun: WHOOSH! The greedy wolf leaped like a bouncy kangaroo, bonked his nose on a branch—BOINK!—and tangled his shoe!",
-        "Red zoomed to the road, straight into a breeze of fluffy white dandelions tickling her knees. The fluff hit her nose with a wiggledy squeeze: ah... ah..."
+        "\"Nice try, fake inspector!\" Red yelled, whipping a cinnamon bun from her basket and flinging it like a Frisbee: WHOOSH! The greedy wolf leaped into the air like a furry kangaroo, bonked his nose on a low oak branch—BOINK!—and tangled his tail in a blackberry bush.",
+        "Red zoomed back onto the main trail, running straight into a giant meadow of fluffy white dandelions. A cloud of fluff drifted straight up her nose, triggering a massive, unstoppable sneeze: ah... ah... AH..."
       ],
       "choices": [
         {
-          "label": "Let out a massive, cloud-blowing AH-CHOO! that sends fluffies swirling around like a zoo.",
+          "label": "Unleash a category-five, tornado-sized AH-CHOO! that blows fluff everywhere.",
           "next": "p4d_fluff_storm"
         },
         {
-          "label": "Pinch your nose tight and hold in your breath, tiptoeing quietly out of the mess.",
+          "label": "Pinch your nose shut like a clothespin and hold your breath until you clear the meadow.",
           "next": "p4e_quiet_sneak"
         }
       ]
     },
     "p4a_slippery_stones": {
-      "artNote": "Red shaking water off her red hood like a wet puppy outside Granny's cottage, where muddy pawprints lead to the door and musical snores rattle the flowerpots.",
+      "artNote": "Red shaking water off her red cape like a wet puppy outside Granny's cottage, where muddy pawprints lead to the door and musical snores rattle the flowerpots.",
       "image": "",
       "paragraphs": [
-        "Boing! Slip! Whoosh! Red danced over the stones, landing KER-SPLASH! without bumping her bones. She shook off her hood like a wet puppy-dog, and marched up to Granny's through morning-dew fog.",
-        "Meanwhile, the wolf had got there ahead, tricked Granny inside, and jumped into her bed—having swallowed poor Granny in one giant GULP! Now loud SNORK-HONK! snores shook the tulips and pulp!"
+        "BOING! SLIP! WHOOSH! Red danced across the mossy stones, landing with a dramatic KER-SPLASH! on the far bank. She shook water off her red cape like a wet golden retriever and marched up to Granny's cottage.",
+        "While she had been frog-hopping across the creek, the wolf had arrived first, tricked Granny into opening the latch, and swallowed her whole in one giant GULP! Now, giant muddy pawprints led straight up the porch steps, and loud, rumbling snores—SNORK-honk-SNORK!—were rattling the flowerpots."
       ],
       "choices": [
         {
-          "label": "Knock politely and sweetly: tap, tap, tap-tap! on the wooden front door with a cheerful rat-tat.",
+          "label": "Knock politely at the front door like a proper guest: tap, tap, tap.",
           "next": "p5a_inside_cottage"
         },
         {
-          "label": "Tiptoe around to the windowpane glass, and squish your nose flat to see what comes to pass.",
+          "label": "Sneak around to the window and press your nose completely flat against the glass.",
           "next": "p5b_window_peek"
         }
       ]
@@ -135,33 +135,33 @@
       "artNote": "Red windmilling her arms like a helicopter while balancing the basket on her head across a log, then arriving at Granny's cottage with snores shaking the shutters.",
       "image": "",
       "paragraphs": [
-        "With the basket on top of her red-hooded head, Red wobbled across like a circus star-tread: teeter-totter-WHOA! When a squirrel gave a shout, she windmilled her arms—and landed right out! Not a single sweet crumb hit the water below, as she skipped up to Granny's all rosy and glow.",
-        "Meanwhile, the wolf had got there ahead, swallowed poor Granny in one giant GULP!, and crawled into bed. Loud SNORK-HONK! snores made the windowpanes shake!"
+        "Red placed the basket squarely on her head and wobbled across the fallen log: teeter-totter-WHOA! Halfway across, a squirrel chattered at her, she windmilled her arms like a ceiling fan, and somehow landed right on her feet on the other bank—without dropping a single crumb!",
+        "Meanwhile, the wolf had already reached Granny's cottage, tricked the old woman into opening the latch, and swallowed Granny whole in a single giant GULP! Loud, rumbling snores—SNORK-honk-SNORK!—were shaking the window shutters."
       ],
       "choices": [
         {
-          "label": "Knock politely and sweetly: tap, tap, tap-tap! on the wooden front door with a cheerful rat-tat.",
+          "label": "Knock politely at the front door like a proper guest: tap, tap, tap.",
           "next": "p5a_inside_cottage"
         },
         {
-          "label": "Tiptoe around to the windowpane glass, and squish your nose flat to see what comes to pass.",
+          "label": "Sneak around to the window and press your nose completely flat against the glass.",
           "next": "p5b_window_peek"
         }
       ]
     },
     "p4c_goose_parade": {
-      "artNote": "Little Red Riding Hood marching proudly up to Granny's bright garden gate followed by five waddling, honking geese in a neat line.",
+      "artNote": "Little Red Riding Hood marching proudly up to Granny's garden gate followed by five waddling, honking geese in a neat royal platoon.",
       "image": "",
       "paragraphs": [
-        "Whether from honking or dandelion snow, the geese loved Red's style and lined up in a row! She marched up to Granny's bright garden-gate latch, with five waddling geese as her feathery watch!"
+        "The geese were so deeply moved by Red's fluent HONK-HONK! speech that they immediately enlisted as her Royal Goose Platoon! She marched all the way to Granny's garden gate with five waddling geese honking proudly in formation behind her."
       ],
       "choices": [
         {
-          "label": "Ask the proud geese to stand guard by the gate, while you bring Granny's warm cinnamon plate.",
+          "label": "Station the geese outside on guard duty while you bring Granny her cinnamon buns.",
           "next": "p5c_tea_party"
         },
         {
-          "label": "Invite all the geese right inside for some tea, for a wacky, wing-flapping, feathered party.",
+          "label": "Invite the entire goose platoon inside for a chaotic, feather-flapping tea party.",
           "next": "p5d_goose_chase"
         }
       ]
@@ -170,15 +170,15 @@
       "artNote": "Red letting out a gigantic sneeze that coats five geese in white dandelion fluff like snowballs as they waddle behind her toward Granny's gate.",
       "image": "",
       "paragraphs": [
-        "Whether from honking or dandelion snow, the geese loved Red's style and lined up in a row! Covered in fluff like five snowballs on feet, they waddled behind her down Granny's neat street!"
+        "AH-CHOOOOOO! Red unleashed a sneeze so magnificent it blew a blizzard of dandelion fluff straight onto a flock of passing geese! Covered in white fluff like five angry snowballs, the geese lined up behind her like a goofy feather parade all the way to Granny's gate."
       ],
       "choices": [
         {
-          "label": "Ask the proud geese to stand guard by the gate, while you bring Granny's warm cinnamon plate.",
+          "label": "Station the fluffy geese outside on guard duty while you bring Granny her cinnamon buns.",
           "next": "p5c_tea_party"
         },
         {
-          "label": "Invite all the geese right inside for some tea, for a wacky, wing-flapping, feathered party.",
+          "label": "Invite the fluffy goose platoon inside for a chaotic, feather-flapping tea party.",
           "next": "p5d_goose_chase"
         }
       ]
@@ -187,38 +187,38 @@
       "artNote": "Inside the cottage, Granny sits in bed wrapped in quilts with a red nose while the wolf's grey shadow creeps past the window outside.",
       "image": "",
       "paragraphs": [
-        "Tiptoeing softly past meadow and mill, Red reached Granny's cottage right over the hill. Poor Granny was tucked in with sniffles and sneezes, wrapped up in quilts from her nose to her knees! Suddenly CREEP!—a grey shadow slid past: the tangled-up wolf had found Granny's at last!"
+        "Tiptoeing past the meadow and the mill without a sound, Red arrived at Granny's cottage right on schedule. Poor Granny was propped up in bed with a bright red nose, sniffling into a giant polka-dot handkerchief. Suddenly, a familiar grey shadow crept past the window—the wolf had finally untangled himself and tracked her down!"
       ],
       "choices": [
         {
-          "label": "Click the door locked and hide Granny away, in the big cozy pantry till danger's at bay.",
+          "label": "Lock the front door and hide Granny inside the giant pantry closet.",
           "next": "p5e_pantry_hideout"
         },
         {
-          "label": "Set up a soup-pot and wooden-spoon trap, right over the doorway to give him a tap.",
+          "label": "Rig up a shiny metal soup-pot booby trap right over the front door.",
           "next": "p5f_soup_pot_trap"
         }
       ]
     },
     "p5a_inside_cottage": {
-      "artNote": "The wolf propped up in Granny's bed wearing a frilly nightcap with giant floppy ears, googly eyes, and pointy teeth poking out while Red giggles.",
+      "artNote": "The wolf propped up in Granny's bed wearing a tiny frilly nightcap with giant floppy ears, googly eyes, and pointy teeth poking out while Red stares at him.",
       "image": "",
       "paragraphs": [
-        "Red stepped inside and walked up to the bed, giggling soft at the cap on his head.",
-        "\"Oh, Granny, what floppy big ears you have got!\"",
-        "\"The better to hear you, my sweet little tot!\"",
-        "\"Oh, Granny, what googly big eyes I can see!\"",
-        "\"The better to spot you, my sweet chickadee!\"",
-        "\"Oh, Granny, what giant sharp teeth fill your grin!\"",
-        "\"The better to gobble you right on in!\""
+        "Red stepped inside and approached the bed, trying desperately not to laugh at how ridiculous her grandmother looked with giant fuzzy ears poking out of a tiny frilly nightcap.",
+        "\"Granny, what enormous, floppy ears you have!\"",
+        "\"All the better to hear you with, my sweet little muffin!\"",
+        "\"Granny, what giant, googly eyes you have!\"",
+        "\"All the better to see you with, my little gumdrop!\"",
+        "\"Granny, what massive, pointy teeth you have got!\"",
+        "\"All the better to eat you up with!\""
       ],
       "choices": [
         {
-          "label": "Gasp so loud that your red hood pops right in the air, and freeze like a statue beside Granny's chair.",
+          "label": "Gasp so dramatically that your red hood flies off and freeze like a garden gnome.",
           "next": "end_woodcutter_rescue"
         },
         {
-          "label": "Splat the sweet honey-butter right onto his snout, and dash for the doorway with one mighty shout.",
+          "label": "Splat the tub of honey butter straight onto his snout and bolt for the front door.",
           "next": "end_slippery_escape"
         }
       ]
@@ -227,15 +227,15 @@
       "artNote": "Red squishing her nose flat on the cottage window glass, spotting a giant grey wolf tail poking out from under Granny's quilt near shiny back-porch pots.",
       "image": "",
       "paragraphs": [
-        "Red squished her nose flat on the glass with a squeak—and spotted a big bushy tail by her cheek, poking right out from beneath Granny's quilt! Beside the back porch stood shiny pots built for banging and clanging!"
+        "Red squished her nose against the glass and spotted a giant grey tail wagging out from under Granny's patchwork quilt! Thinking fast, she noticed a stack of shiny metal pots and wooden spoons sitting on the back porch."
       ],
       "choices": [
         {
-          "label": "Drum on the pots like a rock-and-roll band, yelling for woodcutters close at hand.",
+          "label": "Drum on the pots like a heavy-metal rock star and yell for the woodcutters.",
           "next": "end_slippery_escape"
         },
         {
-          "label": "Sneak in on tiptoe to tie a pink bow, right onto his fluffy tail while he snores low.",
+          "label": "Sneak inside on tiptoe to tie a fancy pink ribbon onto his tail while he snores.",
           "next": "end_woodcutter_rescue"
         }
       ]
@@ -244,15 +244,15 @@
       "artNote": "Granny propped up on fluffy pillows with a bright cherry nose letting out a dramatic sneeze while Red holds warm cinnamon buns and her red hood.",
       "image": "",
       "paragraphs": [
-        "With five noble geese standing guard at the gate, Red skipped inside with her cinnamon plate. Poor Granny sat sniffling under her spread, with a bright cherry nose and a pillowy head: AH-CHOO!"
+        "With five noble geese standing guard outside at attention, Red skipped inside and found Granny propped up on fluffy pillows, letting out earth-shaking, dramatic sneezes: AH-CHOOOO!"
       ],
       "choices": [
         {
-          "label": "Serve warm cinnamon buns with sweet honey and tea, to chase off her sniffles as quick as can be.",
+          "label": "Serve the warm cinnamon buns with sweet honey butter and a steaming mug of tea.",
           "next": "end_giggle_cure"
         },
         {
-          "label": "Turn your red hood into a silly hand-puppet, making goofy squeak-voices to cheer Granny up-it.",
+          "label": "Turn your red hood into a talking hand-puppet and put on a ridiculous comedy show.",
           "next": "end_giggle_cure"
         }
       ]
@@ -261,61 +261,61 @@
       "artNote": "Five angry, flapping geese chasing the startled wolf around Granny's kitchen table while Red bangs a wooden spoon on a frying pan.",
       "image": "",
       "paragraphs": [
-        "The wolf burst inside yelling \"OOGA-BOOG-BOO!\"—and ran straight into geese going \"HONK-HONK-AT-YOU!\" Flapping and honking around the oak bed, those five feathery guards made the silly wolf dread!"
+        "Just as the wolf kicked open the front door yelling \"OOGA-BOOGA!\", he ran face-first into a living room full of angry, flapping geese! The geese chased the wolf in circles around the kitchen table—HONK! SNAP! YELP!—until he dove headfirst out the window!"
       ],
       "choices": [
         {
-          "label": "Bang on a frying pan loud as a drum, while the geese chase him round till he trips on his thumb.",
+          "label": "Bang a wooden spoon on a frying pan to provide battle music as they chase him away.",
           "next": "end_slippery_escape"
         },
         {
-          "label": "Cheer for the geese as they nip at his heels, sending him zooming past flowerbed fields.",
+          "label": "Salute your heroic goose army and yell for the woodcutters to see the show.",
           "next": "end_slippery_escape"
         }
       ]
     },
     "p5e_pantry_hideout": {
-      "artNote": "The wolf looking puzzled at an empty bed while Granny peeks out of the pantry door ready to yell surprise.",
+      "artNote": "The wolf looking utterly confused at an empty bed while Granny peeks out of the pantry door ready to yell surprise.",
       "image": "",
       "paragraphs": [
-        "The wolf burst inside yelling \"OOGA-BOOG-BOO!\"—and stared at an empty, un-Grannied-up bed, while Granny hid giggling behind the sweet bread!"
+        "The wolf burst through the front door yelling \"OOGA-BOOGA!\"—and skidded to a halt in front of a completely empty bed while Granny hid giggling behind the canned peaches in the pantry!"
       ],
       "choices": [
         {
-          "label": "Let Granny pop out yelling \"PEEK-A-BOO, DEAR!\" to send that big silly wolf running in fear.",
+          "label": "Have Granny burst out of the pantry yelling \"SURPRISE!\" to scare him out of his fur.",
           "next": "end_slippery_escape"
         },
         {
-          "label": "Bang on a frying pan loud as a drum, till the startled wolf trips right over his thumb.",
+          "label": "Bang two pot lids together like marching-band cymbals right behind his ears.",
           "next": "end_slippery_escape"
         }
       ]
     },
     "p5f_soup_pot_trap": {
-      "artNote": "A shiny metal soup pot dropping straight onto the wolf's head like a helmet at the front door, making him spin dizzy while Red giggles.",
+      "artNote": "A shiny metal soup pot dropping straight onto the wolf's head like a bucket at the front door, making him spin dizzy while Red giggles.",
       "image": "",
       "paragraphs": [
-        "TAP-TAP-A-TAP! knocked the wolf at the door, pretending he brought Granny's mail from the store. Red yanked the latch open—CLANG-BONK-A-SPLASH! A shiny soup pot crowned his head in a flash! Blinded and dizzy, he spun like a top, and bonked on an oak tree outside with a PLOP!"
+        "TAP-TAP-TAP! knocked the wolf at the door, pretending to be a parcel deliveryman. Red yanked the latch open—CLANG! BONK! SPLASH! A giant metal soup pot dropped straight onto the wolf's head like a shiny helmet! Blinded by the pot, he spun around like a dizzy ballerina and bonked straight into an oak tree outside."
       ],
       "choices": [
         {
-          "label": "Giggle till tears roll right down to your chin, and call for the woodcutters working within.",
+          "label": "Laugh until you fall over and call the woodcutters to haul him away.",
           "next": "end_slippery_escape"
         },
         {
-          "label": "Lock up the door tight and share a sweet feast, of warm cinnamon buns safe away from the beast.",
+          "label": "Bolt the door shut and celebrate with Granny over a plate of warm cinnamon buns.",
           "next": "end_giggle_cure"
         }
       ]
     },
     "end_woodcutter_rescue": {
-      "artNote": "A friendly woodcutter standing in the doorway as Little Red Riding Hood and Granny pop out of the wolf's round beach-ball belly completely unharmed and giggly.",
+      "artNote": "A friendly woodcutter standing in the doorway as Little Red Riding Hood and Granny pop out of the wolf's round beach-ball belly completely unharmed and demanding a bubble bath.",
       "image": "",
       "paragraphs": [
-        "With one giant leap, the silly wolf GLUGGED!—and swallowed Red whole, just like Granny was hugged! Now his tummy was round as a bouncy beach ball, so he flopped on the bed and let out a loud call: HONK-SHOOO! HONK-SHOOO!—snoring so loud that the teacups danced right off the shelf in a crowd!",
-        "A friendly woodcutter heard all the noise, peeked in the window, and gave a big poise. With one swift SNIP-SNAP! of his shiny bright axe, POP! out bounced Red and dear Granny in tracks—safe, sound, and giggly, though Granny declared, \"Let's take a warm bubble bath—my hair's all scared!\""
+        "With one giant leap, the silly wolf swallowed Red whole—GLUG!—just as he had done to Granny! Now his belly was so round and heavy he looked like he had swallowed a giant beach ball. He flopped onto the bed and began to snore so loudly—HONK-SHOOO!—that the teacups danced right off the shelf.",
+        "A friendly woodcutter passing by heard the terrible racket and peeked inside. Seeing the wolf's giant, wobbling tummy, he burst through the door, split the beast open with one swift stroke of his axe, and POP! Out bounced Red and Granny, completely unharmed—though Granny immediately demanded a bubble bath because her hair was ruined!"
       ],
-      "ending": "The Tummy-Rumble & The Woodcutter Ending (1 of 3) Straying off paths and chatting with strangers brings big silly trouble—and though woodcutters save the day, keeping your secrets keeps wolves far away!",
+      "ending": "The Tummy-Rumble & The Woodcutter Ending (1 of 3) Straying off paths and trusting strangers brings big silly trouble—and though woodcutters save the day, keeping your secrets keeps wolves far away!",
       "choices": [
         {
           "label": "Read again to find another ending!",
@@ -327,8 +327,8 @@
       "artNote": "The wolf slipping on spilled honey butter and sliding out the cottage door like a furry bowling ball while Red, Granny, and the woodcutter cheer.",
       "image": "",
       "paragraphs": [
-        "With buttered-up noses, loud pots going CLANG!, honking geese chasing, and Red's shouts that rang, a woodcutter ran up to see all the fuss! The wolf hit the spilled butter—WHOOPS-A-DAISY, BUSS! His paws flew straight up as he slid out the door, like a giant grey bowling ball rolling once more—zooming clean out of the forest for good!",
-        "If Granny was swallowed, the woodcutter popped her right out safe and sound; if she hid in the pantry, she danced all around! Together they sat by the warm crackling fire, eating sweet cinnamon buns to their hearts' desire!"
+        "Between butter-covered noses, clanging pots, honking geese, and Red shouting at the top of her lungs, a woodcutter working nearby came running with his axe! The wolf stepped right into the spilled honey butter—WHOOPS-A-DAISY!—his paws flew straight up in the air, and he slid right out the front door like a furry bowling ball, zooming out of the forest never to be seen again.",
+        "If Granny had been swallowed earlier, the woodcutter swiftly popped her out safe and sound; if she had hidden in the pantry, she danced out cheering! Together, they sat by the warm fire and ate the rest of the cinnamon buns."
       ],
       "ending": "The Slippery Wolf Escape Ending (2 of 3) Quick thinking, loud voices, and one clever trick can send sneaky strangers away double-quick!",
       "choices": [
@@ -342,9 +342,9 @@
       "artNote": "Little Red Riding Hood putting on a silly red-hood puppet show by the cozy fireplace while Granny laughs joyfully with steaming mugs of tea and cinnamon buns.",
       "image": "",
       "paragraphs": [
-        "With the goofy wolf far, far away in the trees, Granny beamed brightly and gave Red a squeeze! Between warm cinnamon buns, honey-sweet tea, and Red's red-hood puppet show full of pure glee, Granny laughed till she let out one final AH-CHOO!—and felt spry as a bunny, all healthy and new! They shared every last crumb by the cozy warm light, before Red skipped back home before starlight and night."
+        "With the goofy wolf far, far away in the trees, Granny beamed brightly and gave Red a giant squeeze! Between the warm cinnamon buns, sweet honey butter, hot tea, and Red turning her red hood into a squeaky hand-puppet, Granny laughed so hard she let out one final AH-CHOO!—and felt completely cured! They shared every last crumb by the cozy fire before Red marched home like a victorious Royal Cake-Guard."
       ],
-      "ending": "The Cozy Giggle Cure Ending (3 of 3) Listening to Mommy keeps trouble away—and makes Granny's teatime the best part of the day!",
+      "ending": "The Cozy Giggle Cure Ending (3 of 3) Listening to good advice keeps trouble away—and makes Granny's teatime the best part of the day!",
       "choices": [
         {
           "label": "Read again to find another ending!",
